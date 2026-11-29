@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-11-28",
+  "pulseDate": "2026-11-29",
   "pulseLabel": "November 2026",
-  "daysSinceMajorRelease": 3,
+  "daysSinceMajorRelease": 4,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -635,6 +635,16 @@
       "permissive": true,
       "access": "HF",
       "notes": "SF lab \u2022 from-scratch 2.18B Pyramid-JiT \u2022 Apache 2.0 \u2022 pixel-space T2I \u2022 660M samples \u2022 field note 4 Nov, HF created 3 Nov \u2022 frozen Qwen3.5-4B text encoder, not in the weights \u2022 research checkpoint, no rendered text \u2022 score basis vs Krea 2 (84): smaller research T2I, under that production base"
+    },
+    {
+      "model": "RD Flow 64",
+      "company": "Retro Diffusion",
+      "released": "2026-11-24",
+      "baseScore": 76,
+      "openSource": true,
+      "closed": false,
+      "access": "HF",
+      "notes": "Astropulse LLC (NH) \u2022 from-scratch 271M hourglass flow T2I \u2022 native 64x64 pixel art with palette and alpha \u2022 non-commercial model license \u2022 525k images \u2022 HF created 24 Nov \u2022 frozen Qwen3-VL-4B prompt reader bundled in the repo, drawing weights are US \u2022 score basis vs P-JiT 21K (80) and Primal VAE (76): smaller specialist pixel T2I, under the Apache P-JiT research base"
     },
     {
       "model": "Mochi 1",

@@ -92,6 +92,7 @@ const COMPANY_LINKS = {
   "DeepGrove": "deepgrove",
   "Krea": "krea",
   "Linum": "Linum-AI",
+  "Retro Diffusion": "Retro-Diffusion",
   "PrismML": "prism-ml",
   "Boson AI": "bosonai",
   "Resemble AI": "ResembleAI",
