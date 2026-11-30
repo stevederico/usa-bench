@@ -146,6 +146,7 @@ const COMPANY_LINKS = {
   "LlamaIndex": "llamaindex",
   "Voyager": "voyager-so",
   "Strands Labs": "StrandsAgents",
+  "RightNow AI": "RightNowAI",
 };
 
 function linkifyCompany(company) {

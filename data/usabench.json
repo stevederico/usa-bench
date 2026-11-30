@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-11-29",
+  "pulseDate": "2026-11-30",
   "pulseLabel": "November 2026",
-  "daysSinceMajorRelease": 4,
+  "daysSinceMajorRelease": 0,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -1790,15 +1790,26 @@
       "notes": "Open vision-language encoder evergreen \u2022 \u26a0\ufe0f aging"
     },
     {
-      "model": "Granite Docling 258M + TTM r3",
+      "model": "Granite Docling V2 (500M / 2B)",
       "company": "IBM",
-      "released": "2025-09-23",
-      "baseScore": 86,
+      "released": "2026-11-30",
+      "baseScore": 89,
       "openSource": true,
       "closed": false,
       "permissive": true,
       "access": "HF",
-      "notes": "Open doc understanding (docling-258M) + granite timeseries TTM-r3 \u2022 Apache 2.0"
+      "notes": "Page-to-DocLang VLMs \u2022 500M on granite-4.0-350m and 2B on granite-4.0-1b (US) \u2022 Apache 2.0 \u2022 successor to Docling 258M \u2022 IBM 1\u2212NED 94.9 / 96.5 vs Nemotron 3.5 Parse 92.9 \u2022 18.5 / 10.1 pg/s H100 with MTP \u2022 HF blog 30 Nov \u2022 TTM r3 timeseries still ships \u2022 score basis vs Nemotron Parse 3.5 (88) and Chandra OCR 2 (84): leads those IBM tables, sits with the open parse band"
+    },
+    {
+      "model": "Granite Embedding Vision R2",
+      "company": "IBM",
+      "released": "2026-11-30",
+      "baseScore": 88,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF",
+      "notes": "748M visual document retriever on granite-embedding-311m-multilingual-r2 (US) \u2022 Apache 2.0 \u2022 single-vector plus ColBERT multi-vector in one pass \u2022 35.3 pg/s H200 \u2022 0.721 nDCG mean of eight benches \u2022 HF blog 30 Nov \u2022 score basis vs EmbeddingGemma 2 (88) and Nomic Embed v2 (90): same speed band as EmbeddingGemma, trails Nomic's fully open text line"
     },
     {
       "model": "LFM2.5-Embedding-350M",
@@ -3102,6 +3113,19 @@
       "chinaBaseLabel": "Kimi K3 (Moonshot)",
       "access": "devin.ai",
       "whyFlagged": "SF lab \u2022 closed Devin SKU 24 Nov \u2022 pure RL on Kimi K3 (2.8T/104B) \u2022 SWE-2.1 plus Lightning (Cerebras, 600 tok/s) and Cyber (Devin Security) \u2022 Terminal-Bench 4.1 50.0 vs SWE-2 24.2 \u2022 FrontierCode 2.0 41.3 vs 24.1 \u2022 ExploitBench 80.0 vs 36.1 \u2022 no weights \u2022 SWE-2 Flash stays on the frontier row (Inkling-Small US) \u2022 foreign Kimi foundation, hard 0"
+    },
+    {
+      "model": "RightNow Duplex v0",
+      "company": "RightNow AI",
+      "released": "2026-11-30",
+      "baseScore": 80,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Step-Audio R1.1 (StepFun)",
+      "access": "HF",
+      "whyFlagged": "YC F26 SF/DE GPU lab \u2022 full-duplex speech stack 30 Nov \u2022 Apache 2.0 serving plus 38.7M encoder and 89M controller \u2022 speech model is Step-Audio R1.1 (StepFun) \u2022 1.0 s median first audio \u2022 foreign StepFun foundation, hard 0"
     }
   ],
   "hardwareWeights": {
