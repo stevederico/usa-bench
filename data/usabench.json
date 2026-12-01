@@ -1,6 +1,6 @@
 {
-  "pulseDate": "2026-11-30",
-  "pulseLabel": "November 2026",
+  "pulseDate": "2026-12-01",
+  "pulseLabel": "December 2026",
   "daysSinceMajorRelease": 0,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
@@ -389,6 +389,18 @@
       "notes": "MSL open agentic 30B dense \u2022 Apache 2.0 \u2022 local always-on agents \u2022 multimodal \u2022 distilled from Muse Spark \u2022 first Meta open weights since Llama 4"
     },
     {
+      "model": "MobileLLM-R2 2.5B",
+      "company": "Meta",
+      "released": "2026-11-30",
+      "baseScore": 86,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + llama.cpp / vLLM",
+      "notes": "FAIR 2.5B on-device reasoner \u2022 own MobileLLM + Muse-Glimmer tokenizer \u2022 1.2T pretrain \u2022 KD from Muse Glimmer 30B (US) \u2022 SWE-V 30.9 vs Qwen3.5-2B 15.6 \u2022 AIME24 59.4 \u2022 LiveCodeBench 47.3 \u2022 recipe + intermediate checkpoints \u2022 FAIR Noncommercial Research License \u2022 HF 30 Nov \u2022 score basis vs SmolLM3 (85) and Aion 1.0 (84): stronger agentic 2.5B, research license sits under Apache small models"
+    },
+    {
       "model": "MetaEncoder v1",
       "company": "Meta",
       "released": "2026-11-12",
@@ -512,6 +524,18 @@
       "permissive": true,
       "access": "HF",
       "notes": "Fully open (weights + Dolma data + OLMo-core + recipes) \u2022 Strong reasoning \u2022 Transparent research model"
+    },
+    {
+      "model": "Olmicro (275M\u20132.7B)",
+      "company": "Ai2 (allenai)",
+      "released": "2026-11-30",
+      "baseScore": 82,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": true,
+      "permissive": true,
+      "access": "HF",
+      "notes": "Fully open 275M\u20132.7B hybrid (Gated DeltaNet 4:1 full attention, no RoPE) \u2022 Apache 2.0 \u2022 Dolma 3 + 1,707 checkpoints + Olmo-core + optimizer state \u2022 64K \u2022 5.27T on 2.7B \u2022 OlmoBaseEval 56.5 vs SmolLM3 3B 56.7 on half the tokens \u2022 HF blog 30 Nov \u2022 score basis vs SmolLM3 (85) and OLMo 3.1 (94): fully open small research ladder, matches SmolLM3, under the 32B instruct line"
     },
     {
       "model": "Marin Mochi 535B-A23B",
@@ -841,6 +865,17 @@
       "notes": "Baker Lab (UW) + NVIDIA GenAIR \u2022 flow-matching sequence and all-atom structure \u2022 436M \u2022 BSD-3 weights and code \u2022 training data on HF \u2022 current pair dated 19 Oct \u2022 GTC Berlin 21 Oct \u2022 specialist beside Evo 2"
     },
     {
+      "model": "CodonFM 5B",
+      "company": "NVIDIA",
+      "released": "2026-12-01",
+      "baseScore": 87,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF + NGC",
+      "notes": "NVIDIA BioNeMo codon-level RNA FM \u2022 5B Encodon + CDWT sibling \u2022 5\u00d7 prior 1B \u2022 NVIDIA Open Model License \u2022 code Apache \u2022 GTC Washington 1 Dec \u2022 ClinVar synonymous AUROC lead in the family \u2022 frozen-embed TE/expression Spearman ~0.72\u20130.73 \u2022 score basis vs RFD4-Proteina (86) and Evo 2 (90): larger codon specialist, sits with that bio band"
+    },
+    {
       "model": "Foundation-Sec-8B",
       "company": "Cisco Foundation AI",
       "released": "2025-04-01",
@@ -985,15 +1020,15 @@
       "notes": "Open diffusion language model family (Gemma line) \u2022 26B-A4B instruct"
     },
     {
-      "model": "Granite Vision / Speech / Switch / Swash",
+      "model": "Granite Vision 5.0 / Switch / Swash",
       "company": "IBM",
-      "released": "2026-05-01",
+      "released": "2026-11-30",
       "baseScore": 90,
       "openSource": true,
       "closed": false,
       "permissive": true,
       "access": "HF + Ollama",
-      "notes": "Granite 4.1 vision + Switch MoE + Swash beside Granite 4.2 text \u2022 speech line is Granite Speech 5.0 \u2022 Apache 2.0"
+      "notes": "Vision 5.0 4B document VLM on granite-4.1-3B + SigLIP2 (US) \u2022 Apache 2.0 \u2022 GRPO post-train \u2022 multi-panel and 12-language charts \u2022 Switch 4.1 MoE and Swash stay in the family \u2022 speech line is Granite Speech 5.0 \u2022 HF card 30 Nov \u2022 SFT 86.8 then GRPO 87.4 avg vs Vision 4.1 77.1 \u2022 score basis vs Granite Docling V2 (89) and Nemotron Parse 3.5 (88): chart/KVP specialist beside those parse rows"
     },
     {
       "model": "Sapiens2",
