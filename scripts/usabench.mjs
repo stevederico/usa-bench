@@ -127,7 +127,7 @@ const COMPANY_LINKS = {
   "Loop": "openjev",
   "vLLM": "vllm-sr",
   "Stanford / NVIDIA": "Contrastive-LM",
-  "Amazon": "amazon",
+  "Amazon": "Amazon-FMR",
   "Hugging Face Bio": "HuggingFaceBio",
   "Recursive": "RecursiveSI",
   "Ricursive Intelligence": "ricursiveAI",

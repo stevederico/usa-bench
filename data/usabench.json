@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-01",
+  "pulseDate": "2026-12-02",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 0,
+  "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -142,6 +142,18 @@
       "permissive": true,
       "access": "HF + platform.reflection.ai",
       "notes": "Brooklyn lab \u2022 from-scratch pretrain \u2022 501B/23B MoE Apache 2.0 weights 16 Oct \u2022 1M ctx \u2022 SWE-V 81.6 \u2022 Terminal Bench 2.1 80.1 \u2022 GPQA-D 90.6 \u2022 BF16/FP8/NVFP4 + DFlash2 drafter \u2022 Mirror CLI \u2022 40+ partners \u2022 weights + tokenizer + reference, no training data"
+    },
+    {
+      "model": "Ergo",
+      "company": "Amazon",
+      "released": "2026-12-01",
+      "baseScore": 98,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + Amazon Bedrock",
+      "notes": "Amazon FMR \u2022 from-scratch pretrain \u2022 1.1T/55B MoE \u2022 1M ctx \u2022 Amazon Ergo Open-Weights License ($20M MaaS cap) \u2022 DeepSWE 74.2 vs Muse Spark Open 56.6 and Beam 42.0 \u2022 FrontierSWE v2 31.5 \u2022 Terminal-Bench 4.0 46.2 \u2022 MXFP4/MXFP8/BF16 + Ergo-dspark \u2022 HF 1 Dec \u2022 weights + tokenizer, no training data \u2022 score basis vs Muse Spark Open (98) and Beam (97): leads those US open rows on DeepSWE and FrontierSWE v2, text-only coding flagship"
     },
     {
       "model": "Flint",
@@ -1287,6 +1299,17 @@
       "closed": false,
       "access": "HF",
       "notes": "Open medical multimodal Gemma family (1.5-4B, 4B-it, 27B-it) \u2022 clinical imaging + text"
+    },
+    {
+      "model": "CellGemma",
+      "company": "Google",
+      "released": "2026-12-01",
+      "baseScore": 87,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF",
+      "notes": "Gemma 4 E4B cell-perturbation specialist \u2022 Apache 2.0 \u2022 8B/4.5B effective \u2022 gene-native tokenizer \u2022 10 public perturbation sets \u2022 blog 1 Dec \u2022 score basis vs MedGemma (88) and CodonFM 5B (87): current Gemma 4 biology specialist, sits with that bio band"
     },
     {
       "model": "Granite Speech 5.0",
