@@ -4,6 +4,18 @@
 - Add ten US open-weight models (Nomic Embed v2, Evo 2, Essential Rnj-1, Foundation-Sec-8B, Orpheus TTS, Ultravox, YOLO11, DBRX, StripedHyena/RedPajama, Bark)
 - Link ten more companies to Hugging Face orgs
 
+0.87.0
+
+  Update Flint 1.1
+  Add Edge Robotics
+  Add GPT-6.2 Cyber
+  Flag MolmoWeb 2
+  Flag DR-Tulu2
+  Flag ASENA-VLN
+  Flag MiniMax NVFP4
+  Flag CogACT2
+  Advance December pulse
+
 0.86.0
 
   Add Amazon Ergo

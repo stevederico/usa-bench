@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-02",
+  "pulseDate": "2026-12-03",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 1,
+  "daysSinceMajorRelease": 2,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -156,15 +156,15 @@
       "notes": "Amazon FMR \u2022 from-scratch pretrain \u2022 1.1T/55B MoE \u2022 1M ctx \u2022 Amazon Ergo Open-Weights License ($20M MaaS cap) \u2022 DeepSWE 74.2 vs Muse Spark Open 56.6 and Beam 42.0 \u2022 FrontierSWE v2 31.5 \u2022 Terminal-Bench 4.0 46.2 \u2022 MXFP4/MXFP8/BF16 + Ergo-dspark \u2022 HF 1 Dec \u2022 weights + tokenizer, no training data \u2022 score basis vs Muse Spark Open (98) and Beam (97): leads those US open rows on DeepSWE and FrontierSWE v2, text-only coding flagship"
     },
     {
-      "model": "Flint",
+      "model": "Flint 1.1",
       "company": "Recursive",
-      "released": "2026-10-21",
+      "released": "2026-12-02",
       "baseScore": 94,
       "openSource": true,
       "closed": false,
       "permissive": true,
       "access": "HF + rec",
-      "notes": "SF lab \u2022 from-scratch pretrain \u2022 39.8B/2.5B MoE \u2022 Apache 2.0 \u2022 262K ctx \u2022 SWE-V 74.2 \u2022 SWE-Pro v2 89.7 \u2022 Terminal-Bench 2.1 54.9 \u2022 weights + tokenizer, no training data \u2022 score basis vs Muse Glimmer 30B and Beam: leads MoE under 50B on Recursive cards, trails those larger US peers on some agent benches"
+      "notes": "SF lab \u2022 from-scratch pretrain, new post-train 2 Dec \u2022 39.8B/2.5B MoE \u2022 Apache 2.0 \u2022 262K ctx \u2022 SWE-V 76.6 \u2022 SWE-Pro v2 91.5 \u2022 Terminal-Bench 2.1 64.5 \u2022 tool-call errors \u22640.4% across six harnesses \u2022 weights + tokenizer, no training data \u2022 score basis vs Muse Glimmer 30B and Beam: leads MoE under 50B on Recursive cards, trails those larger US peers on some agent benches"
     },
     {
       "model": "Ripple-65B Preview",
@@ -246,6 +246,16 @@
       "closed": true,
       "access": "ChatGPT Work / Codex / API",
       "notes": "Closed everyday \u2022 17 Nov \u2022 gpt-6.2-sol \u2022 1.05M ctx \u2022 $2/$10 \u2022 AA Index 57, level with GPT-6 Astra at about 15% of that cost \u2022 FrontierCode 2.0 within 0.5 of Astra at one-fifth the cost \u2022 no weights \u2022 score basis vs GPT-6.1 Sol family (89) and Terra (86): current Sol, two AA points over 6.1 Sol"
+    },
+    {
+      "model": "GPT-6.2 Cyber",
+      "company": "OpenAI",
+      "released": "2026-12-01",
+      "baseScore": 89,
+      "openSource": false,
+      "closed": true,
+      "access": "API / Codex / Amazon Bedrock (Daybreak)",
+      "notes": "Closed cyber SKU of GPT-6.2 \u2022 1 Dec re:Invent \u2022 early access API, Codex, Bedrock \u2022 stronger cyber tasks and more efficient tokens than GPT-6 Cyber (OpenAI) \u2022 no public benches or price yet \u2022 Daybreak Red \u2022 no weights \u2022 score basis vs GPT-6 Cyber (88) and GPT-6.2 Astra (92): 6.2-era specialist, restricted access"
     },
     {
       "model": "Grok 4.7 / 4.6",
@@ -2268,6 +2278,16 @@
       "notes": "2B driving VLA on Cosmos 3 Edge (US Nemotron backbone) \u2022 SigLIP2 vision \u2022 0.2B diffusion action expert \u2022 OpenMDW-1.1 \u2022 DRIVE AGX Thor \u2022 HF 10 Nov \u2022 Lingo-Judge 75.2 \u2022 AlpaSim 15.15 km per at-fault incident \u2022 minADE_6 0.52 m \u2022 score basis vs Alpamayo2-Super (89) and GR00T-N1.7 (88): smaller in-vehicle sibling, under the 34B Super row"
     },
     {
+      "model": "Alpamayo 2 Edge Robotics",
+      "company": "NVIDIA",
+      "released": "2026-12-01",
+      "baseScore": 84,
+      "openSource": true,
+      "closed": false,
+      "access": "HF",
+      "notes": "2.6B robot-nav VLA on Cosmos 3 Edge (US) \u2022 indoor plus offroad \u2022 0.2B diffusion action expert \u2022 NVIDIA noncommercial \u2022 HF 1 Dec \u2022 R2R-CE 73.08 \u2022 RxR-CE 76.48 \u2022 score basis vs Alpamayo 2 Edge (85) and GR00T-N1.7 (88): same backbone, research robot sibling, under the OpenMDW driving Edge row"
+    },
+    {
       "model": "Antares (350M\u20133B)",
       "company": "Cisco Foundation AI",
       "released": "2026-07-22",
@@ -3184,6 +3204,68 @@
       "chinaBaseLabel": "Step-Audio R1.1 (StepFun)",
       "access": "HF",
       "whyFlagged": "YC F26 SF/DE GPU lab \u2022 full-duplex speech stack 30 Nov \u2022 Apache 2.0 serving plus 38.7M encoder and 89M controller \u2022 speech model is Step-Audio R1.1 (StepFun) \u2022 1.0 s median first audio \u2022 foreign StepFun foundation, hard 0"
+    },
+    {
+      "model": "DR-Tulu2-4B",
+      "company": "Ai2 (allenai)",
+      "released": "2026-11-30",
+      "baseScore": 76,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3.5-4B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "Ai2 Deep Research agent \u2022 Apache 2.0 \u2022 RL on Qwen3.5-4B, no SFT \u2022 128K \u2022 10-bench average 49.3 vs Qwen3.5-397B 50.2 \u2022 HF 30 Nov \u2022 foreign Qwen foundation, hard 0"
+    },
+    {
+      "model": "MolmoWeb 2 (4B / 9B / 27B)",
+      "company": "Ai2 (allenai)",
+      "released": "2026-12-02",
+      "baseScore": 76,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3.5 / Qwen3.6 (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "Ai2 visual web agents \u2022 Apache 2.0 \u2022 4B and 9B on Qwen3.5, 27B on Qwen3.6-27B \u2022 Online-Mind2Web 75.3 (27B) \u2022 WebVoyager 94.2 \u2022 blog 2 Dec \u2022 foreign Qwen foundation, hard 0"
+    },
+    {
+      "model": "ASENA-VLN-4B",
+      "company": "NVIDIA",
+      "released": "2026-12-02",
+      "baseScore": 72,
+      "openSource": true,
+      "closed": false,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3-VL-4B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "NVIDIA GEAR vision-language navigation \u2022 fine-tune of Qwen3-VL-4B-Instruct \u2022 NVIDIA noncommercial plus Apache base \u2022 HF 2 Dec \u2022 foreign Qwen foundation, hard 0"
+    },
+    {
+      "model": "MiniMax-H3-NVFP4",
+      "company": "NVIDIA",
+      "released": "2026-12-01",
+      "baseScore": 78,
+      "openSource": true,
+      "closed": false,
+      "chinaBase": true,
+      "chinaBaseLabel": "MiniMax-H3 (MiniMax, China)",
+      "access": "HF",
+      "whyFlagged": "NVIDIA NVFP4 quant of MiniMax-H3 T2VA \u2022 33B H3-Omni-Transformer \u2022 Model Optimizer \u2022 HF 1 Dec \u2022 NVIDIA does not own the base \u2022 foreign MiniMax foundation, hard 0"
+    },
+    {
+      "model": "CogACT2",
+      "company": "Microsoft",
+      "released": "2026-11-26",
+      "baseScore": 74,
+      "openSource": true,
+      "closed": false,
+      "chinaBase": true,
+      "chinaBaseLabel": "RynnBrain1.1-2B / Qwen3.5-VL (Alibaba DAMO)",
+      "access": "HF",
+      "whyFlagged": "Microsoft Research 2.4B VLA \u2022 fine-tunes on LIBERO, RoboTwin, RoboDojo 26 Nov \u2022 encoder is Alibaba DAMO RynnBrain1.1-2B (Qwen3.5-VL) \u2022 pretrained checkpoint still pending \u2022 foreign Qwen foundation, hard 0"
     }
   ],
   "hardwareWeights": {
