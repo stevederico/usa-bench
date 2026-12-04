@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-03",
+  "pulseDate": "2026-12-04",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 2,
+  "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -308,6 +308,16 @@
       "notes": "Closed mid-flagship \u2022 18 Nov \u2022 gemini-4-neon \u2022 1M ctx \u2022 $3/$15 \u2022 AA Index 61 at xhigh, two over Carbon (59) and one under GPT-6.2 Astra (62) \u2022 Vals Index #2 70.9 \u2022 Coding Agent Index 58.6 \u2022 no weights \u2022 score basis vs Carbon (91) and Astra (92): two AA points over Carbon, one under Astra"
     },
     {
+      "model": "Gemini 4 Live / Live Translate",
+      "company": "Google",
+      "released": "2026-12-02",
+      "baseScore": 86,
+      "openSource": false,
+      "closed": true,
+      "access": "gemini.google.com / Gemini Live API / AI Studio / Antigravity",
+      "notes": "Closed Gemini 4 audio \u2022 2 Dec \u2022 Live 3x faster than 3.8 Live, 0.39s first audio \u2022 Tau Voice v2 79.6% at high vs 3.8 Live 65.1% \u2022 Live Translate 70+ languages, start time under 2s \u2022 2,000+ voices \u2022 no weights \u2022 score basis vs GPT-Live 1.1 (84) and Grok Voice 3.0 (85): Gemini 4 live SKU, faster than 3.8 Live"
+    },
+    {
       "model": "Gemini 3.8 + Nano Banana 2.1",
       "company": "Google",
       "released": "2026-10-06",
@@ -490,7 +500,7 @@
       "openSource": false,
       "closed": true,
       "access": "GitHub Copilot / Foundry / Azure",
-      "notes": "Closed MAI family \u2022 17 Nov Ignite \u2022 Code 2 and Code 2 Flash in Copilot: 98% of GPT-6.1 Sol at 40% cost, 96% of Opus 5.5 at 5% cost on DeepSWE 1.1 / Terminal Bench 2.1 / SWE-Atlas / FrontierCode v1.1 \u2022 Image 2.7 AA-Image-Editing v2.1 #1 vs GPT Image 2.6 Sunburst \u2022 Realtime 1 speech-to-speech $0.01/min, vendor Pareto vs GPT-Realtime 2.1 \u2022 Transcribe 2 still in Dragon Copilot \u2022 licensed weights for Azure customers \u2022 no public weights \u2022 score basis vs SWE-2 Flash (84) and GPT-6.1 Sol (89): everyday coding SKU, trails Sol as a general model"
+      "notes": "Closed MAI family \u2022 17 Nov Ignite \u2022 Code 2 and Code 2 Flash in Copilot: 98% of GPT-6.1 Sol at 40% cost, 96% of Opus 5.5 at 5% cost on DeepSWE 1.1 / Terminal Bench 2.1 / SWE-Atlas / FrontierCode v1.1 \u2022 Image 2.7 AA-Image-Editing v2.1 #1 vs GPT Image 2.6 Sunburst \u2022 Realtime 1 speech-to-speech $0.01/min, vendor Pareto vs GPT-Realtime 2.1 \u2022 Transcribe 2.5 is a separate ASR row \u2022 licensed weights for Azure customers \u2022 no public weights \u2022 score basis vs SWE-2 Flash (84) and GPT-6.1 Sol (89): everyday coding SKU, trails Sol as a general model"
     },
     {
       "model": "MAI Cyber 2 Flash",
@@ -501,6 +511,16 @@
       "closed": true,
       "access": "Microsoft security products (MDASH)",
       "notes": "Closed cyber SKU \u2022 17 Nov \u2022 1M ctx, 4\u00d7 MAI Cyber 1.1 Flash \u2022 CyberGym-E2E 92.3 vs GPT-6 Astra 91.5 at under 2% cost per task \u2022 WebExploitBench 40.4 vs GPT-5.6 Cyber 38.4 \u2022 $0.10/$0.50 \u2022 MDASH mid-December, not a public API \u2022 no weights \u2022 score basis vs GPT-6 Cyber (88) and SWE-2 Flash (84): specialist Flash, product-only access"
+    },
+    {
+      "model": "MAI Transcribe 2.5",
+      "company": "Microsoft",
+      "released": "2026-12-03",
+      "baseScore": 91,
+      "openSource": false,
+      "closed": true,
+      "access": "Foundry / OpenRouter / Vercel",
+      "notes": "Closed ASR \u2022 3 Dec public preview \u2022 in-house Microsoft AI \u2022 65 languages \u2022 10,000 keywords \u2022 $0.10/hour \u2022 FLEURS 4.5% WER vs Scribe v3 5.2 and GPT-Transcribe 12.4 \u2022 hour of audio under 6 seconds \u2022 no weights \u2022 score basis vs SOV-Transcribe-1 (91) and whisper-large-v3 (90): closed FLEURS lead, sits under those open ASR rows after the closed penalty"
     },
     {
       "model": "INTELLECT-1",
@@ -1250,6 +1270,17 @@
       "notes": "San Francisco lab \u2022 26.6B/4.6B speech LM \u2022 Whisper large-v3 encoder on Gemma 4 26B-A4B \u2022 Apache 2.0 \u2022 non-streaming ASR \u2022 7 languages \u2022 AA open WER 2.28% vs Nemotron 3.5 Transcribe 2.81% \u2022 VoiceCodeBench #2 of 23 \u2022 blog 12 Nov \u2022 US Gemma and Whisper weights \u2022 score basis vs Nemotron 3.5 Transcribe (89) and whisper-large-v3 (90): new open ASR lead, same active size as Nemotron"
     },
     {
+      "model": "SOV-Omni-1-Mini",
+      "company": "Salesforce",
+      "released": "2026-12-03",
+      "baseScore": 90,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF",
+      "notes": "SF Sovereign Intelligence \u2022 31.4B speech-to-action on Gemma 4 31B plus Whisper large-v3-turbo (US) \u2022 Apache 2.0 \u2022 English \u2022 32K \u2022 text or tool calls, external TTS \u2022 \u03c4-Voice 2.0 44.9% #1 open \u2022 VoiceBench 90.60 #1 open \u2022 Big Bench Audio 97.0% \u2022 HF 3 Dec \u2022 score basis vs SOV-Transcribe-1 (91) and Apriel Voice 27B (86): spoken-agent sibling of Transcribe, trails that ASR lead"
+    },
+    {
       "model": "LocateAnything-3B",
       "company": "NVIDIA",
       "released": "2026-06-12",
@@ -1301,14 +1332,14 @@
       "notes": "Open 740M Gemma embedding \u2022 text + vision/video vectors \u2022 on-device retrieval"
     },
     {
-      "model": "MedGemma (1.5-4B / 4B / 27B)",
+      "model": "MedGemma 2",
       "company": "Google",
-      "released": "2026-04-13",
-      "baseScore": 88,
+      "released": "2026-12-03",
+      "baseScore": 89,
       "openSource": true,
       "closed": false,
       "access": "HF",
-      "notes": "Open medical multimodal Gemma family (1.5-4B, 4B-it, 27B-it) \u2022 clinical imaging + text"
+      "notes": "Gemma 4 health specialist \u2022 26B MoE A4B (~3.8B active) plus E4B \u2022 native tool calling, FHIR/SQL, grounding \u2022 HAI-DEF terms \u2022 MedAgentBench 86.3 vs Gemma 4 26B 81.3 \u2022 128K validated, 26B to 256K \u2022 HF 3 Dec \u2022 1.5 stays for some image tasks \u2022 score basis vs CellGemma (87) and MedGemma 1.5 (88): current Gemma 4 clinical line"
     },
     {
       "model": "CellGemma",
@@ -3230,6 +3261,19 @@
       "chinaBaseLabel": "Qwen3.5 / Qwen3.6 (Alibaba)",
       "access": "HF",
       "whyFlagged": "Ai2 visual web agents \u2022 Apache 2.0 \u2022 4B and 9B on Qwen3.5, 27B on Qwen3.6-27B \u2022 Online-Mind2Web 75.3 (27B) \u2022 WebVoyager 94.2 \u2022 blog 2 Dec \u2022 foreign Qwen foundation, hard 0"
+    },
+    {
+      "model": "Molmo 3 (4B / 8B)",
+      "company": "Ai2 (allenai)",
+      "released": "2026-12-03",
+      "baseScore": 78,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3-4B-Instruct-2507 / Qwen3-8B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "Ai2 3D VLM \u2022 Apache 2.0 \u2022 4B from Qwen3-4B-Instruct-2507, 8B from Qwen3-8B, SigLIP 2 vision \u2022 Depth-Eval 83.6 / 83.0 vs Gemini 4 Argon 62.0 \u2022 blog 3 Dec \u2022 foreign Qwen foundation, hard 0 \u2022 MolmoAct2 and MolmoMotion stay on the frontier row"
     },
     {
       "model": "ASENA-VLN-4B",
