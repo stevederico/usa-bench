@@ -1,5 +1,5 @@
 {
-  "pulseDate": "2026-12-04",
+  "pulseDate": "2026-12-05",
   "pulseLabel": "December 2026",
   "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
@@ -1778,6 +1778,17 @@
       "notes": "Open time-series foundation (TimesFM-3, 330M) \u2022 successor to 2.5-200M"
     },
     {
+      "model": "Chronos-3",
+      "company": "Amazon",
+      "released": "2026-12-04",
+      "baseScore": 90,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF",
+      "notes": "Amazon Science encoder-only TSFM \u2022 25M\u20131.5B \u2022 Apache 2.0 \u2022 32K context \u2022 103 quantiles \u2022 optional text steering \u2022 fev-bench SQL 53.5 / GIFT-Eval WQL 56.9 / TIME 48.5 vs Chronos-2 47.3 / 51.5 / 44.4 \u2022 HF 4 Dec \u2022 optional Qwen3-Embedding-0.6B text encoder downloaded separately, forecast weights are Amazon \u2022 score basis vs TimesFM 3 (89) and TimeH2O (86): SOTA on those three Amazon tables, Apache"
+    },
+    {
       "model": "TimeH2O-v1",
       "company": "H2O.ai",
       "released": "2026-10-26",
@@ -2482,6 +2493,18 @@
       "chinaBaseLabel": "Qwen3-32B (Alibaba)",
       "access": "HF",
       "whyFlagged": "US company speculative-decoding draft models \u2022 trained against Qwen3-32B targets \u2022 foreign foundation, not US from-scratch LLM"
+    },
+    {
+      "model": "DStreamer",
+      "company": "Apple",
+      "released": "2026-12-02",
+      "baseScore": 70,
+      "openSource": true,
+      "closed": false,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3-4B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "Apple AIML diffusion speculative-decoding adapter \u2022 drafts on Qwen3-4B KV cache \u2022 Apple Machine Learning Research Model license \u2022 arXiv 2612.04814 \u2022 HF about 3 Dec \u2022 foreign Qwen foundation, hard 0 \u2022 Arctic-LSTM-Speculator stays a separate flagged row"
     },
     {
       "model": "canary-qwen-2.5b",
@@ -3310,6 +3333,19 @@
       "chinaBaseLabel": "RynnBrain1.1-2B / Qwen3.5-VL (Alibaba DAMO)",
       "access": "HF",
       "whyFlagged": "Microsoft Research 2.4B VLA \u2022 fine-tunes on LIBERO, RoboTwin, RoboDojo 26 Nov \u2022 encoder is Alibaba DAMO RynnBrain1.1-2B (Qwen3.5-VL) \u2022 pretrained checkpoint still pending \u2022 foreign Qwen foundation, hard 0"
+    },
+    {
+      "model": "Sico-GUI (0.8B / 2B / 4B / 9B)",
+      "company": "Microsoft",
+      "released": "2026-12-04",
+      "baseScore": 74,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3.5 (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "Microsoft Sico Android GUI agents \u2022 MIT \u2022 0.8B / 2B / 4B / 9B fine-tunes of Qwen3.5 \u2022 seven rounds of data-model co-evolution \u2022 AndroidWorld 54.3 (4B) and 61.5 (9B) \u2022 HF 4 Dec \u2022 foreign Qwen foundation, hard 0 \u2022 GELab-Zero stays on the frontier row"
     }
   ],
   "hardwareWeights": {
