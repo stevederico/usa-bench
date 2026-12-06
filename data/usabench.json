@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-05",
+  "pulseDate": "2026-12-06",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 1,
+  "daysSinceMajorRelease": 2,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -69,15 +69,15 @@
       "whyFlagged": "74B/9B pruned + distilled from Super VL (own NVIDIA weights) \u2022 2-bit QAT fits ~24GB (RTX Spark / GB10 local agents) \u2022 256K ctx \u2022 multimodal \u2022 OpenMDW-1.1 \u2022 weights + data + recipes open \u2022 GPQA-D 86.4 (Lightning 75.6) \u2022 foreign SFT synth + agent trajectories, noted, soft \u221215 (not hard 0)"
     },
     {
-      "model": "Nemotron 3.5 Bolt E4B",
+      "model": "Nemotron 3.5 Bolt E4B / E2B",
       "company": "NVIDIA",
-      "released": "2026-10-23",
+      "released": "2026-12-04",
       "baseScore": 88,
       "openSource": true,
       "closed": false,
       "permissive": true,
       "access": "HF + NGC",
-      "notes": "8B/4B post-train of Gemma 4 E4B (US base) \u2022 64K \u2022 Q4_K_M ~4GB target \u2022 OpenMDW-1.1 \u2022 RL with NeMo Gym \u2022 named synth teacher GPT-OSS-120B (US) \u2022 conversational agents on RTX and Jetson \u2022 HF 23 Oct \u2022 score basis vs Dory 4B (86) and Granite Speech 5.0 (88): leads Gemma 4 E4B on NVIDIA agent benches, stays in the small-model band"
+      "notes": "E4B 8B/4B post-train of Gemma 4 E4B (US) 23 Oct \u2022 E2B 5B/2B distilled from E4B onto Gemma 4 E2B (US) 4 Dec \u2022 64K \u2022 OpenMDW-1.1 \u2022 RL with NeMo Gym \u2022 E4B teacher GPT-OSS-120B (US) \u2022 E2B Q4_K_M ~2GB \u2022 conversational agents on RTX and Jetson \u2022 score basis vs Dory 4B (86) and Granite Speech 5.0 (88): E4B leads Gemma 4 E4B on NVIDIA agent benches, E2B is the 2GB sibling"
     },
     {
       "model": "Nemotron Labs Dory 1.0",
@@ -1756,6 +1756,18 @@
       "permissive": true,
       "access": "HF",
       "notes": "331.7M kilometer-scale atmosphere emulator \u2022 own PixelDiT \u2022 OpenMDW-1.1 \u2022 weights, PhysicsNeMo code, and CC BY 4.0 SCREAM data \u2022 HF 2 Nov \u2022 score basis vs TimesFM 3 (89) and TimeH2O (86): same size band as TimesFM, storm-resolving specialist under the general forecaster"
+    },
+    {
+      "model": "Vernier",
+      "company": "Ai2 (allenai)",
+      "released": "2026-12-05",
+      "baseScore": 80,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": true,
+      "permissive": false,
+      "access": "HF + GitHub",
+      "notes": "Ai2 weather downscaler \u2022 from-scratch 129M Det plus 142M Prob ensemble \u2022 100 m temperature, dew point, and wind from NOAA HRRR \u2022 OlmoEarth Artifact License \u2022 weights, code, and training data \u2022 HF 5 Dec \u2022 MAE wind 0.67 vs HRRR 1.91 \u2022 score basis vs STRATA (80) and TimesFM 3 (89): same specialist band as STRATA, under the general TSFM rows"
     },
     {
       "model": "LidarVerse",
