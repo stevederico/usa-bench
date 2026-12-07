@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-06",
+  "pulseDate": "2026-12-07",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 2,
+  "daysSinceMajorRelease": 3,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -1831,6 +1831,18 @@
       "notes": "Apple AIML \u2022 metric monocular depth for photos and video \u2022 S 24M / B 97M / L 334M / H+ 872M plus 23.5M focal estimator \u2022 Apple Machine Learning Research Model license (research only) \u2022 arXiv 2611.26603 \u2022 HF 19 Nov \u2022 native-resolution DPT \u2022 score basis vs SigLIP2 (86) and DINOv3 (88): specialist depth, research license sits under those vision backbones"
     },
     {
+      "model": "LoopMap",
+      "company": "Meta",
+      "released": "2026-12-02",
+      "baseScore": 82,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + GitHub",
+      "notes": "Meta FAIR 1B looping SfM transformer \u2022 camera poses, depth, and point clouds from overlapping images or video \u2022 FAIR Noncommercial Research License \u2022 HF created 2 Dec, card 7 Dec \u2022 score basis vs Depth Pro 2 (84) and GEM-X (78): larger 3D reconstruction specialist, research license sits under Depth Pro"
+    },
+    {
       "model": "Primal VAE",
       "company": "Ostris",
       "released": "2026-10-30",
@@ -2372,6 +2384,17 @@
       "permissive": true,
       "access": "HF",
       "notes": "Open DFT exchange-correlation functional (MSR AI for Science) \u2022 MIT \u2022 chemistry accuracy vs hybrid functionals at meta-GGA cost"
+    },
+    {
+      "model": "Ising-Decoder Ultra",
+      "company": "NVIDIA",
+      "released": "2026-12-01",
+      "baseScore": 80,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF + GitHub",
+      "notes": "NVIDIA Ising QEC pre-decoder \u2022 25.4M 3D CNN \u2022 OpenMDW-1.1 \u2022 SurfaceCode Experimental Ultra 1 Dec \u2022 23x LER vs PyMatching at d=19 p=0.004 \u2022 Accurate sibling is smaller \u2022 Apache training code \u2022 synthetic on-the-fly data, no stored corpus \u2022 score basis vs STRATA (80) and Skala 1.1 (84): quantum specialist, same band as STRATA"
     },
     {
       "model": "Underdog Bark 3.0",
