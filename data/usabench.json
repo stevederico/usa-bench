@@ -1,5 +1,5 @@
 {
-  "pulseDate": "2026-12-07",
+  "pulseDate": "2026-12-08",
   "pulseLabel": "December 2026",
   "daysSinceMajorRelease": 3,
   "chinaBasePenalty": 25,
@@ -1405,6 +1405,17 @@
       "notes": "Open Segment Anything 3 / 3.1 mask generation \u2022 facebook research"
     },
     {
+      "model": "BEN3",
+      "company": "Prama LLC",
+      "released": "2026-12-01",
+      "baseScore": 82,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF",
+      "notes": "Shawnee, KS lab (BackgroundErase) \u2022 MIT image and video cutout \u2022 DINOv3 ViT-B/16 encoder (US) plus DPT decoder \u2022 464 MB open generator \u2022 commercial fusion net stays closed \u2022 HF 1 Dec \u2022 score basis vs SAM 3 (90) and Depth Pro 2 (84): specialist background removal, under those vision rows"
+    },
+    {
       "model": "DINOv3",
       "company": "Meta",
       "released": "2025-08-01",
@@ -1475,6 +1486,16 @@
       "closed": true,
       "access": "ideogram.ai",
       "notes": "Closed text-to-image flagship \u2022 US company \u2022 strong typography"
+    },
+    {
+      "model": "Juice-1",
+      "company": "MagicPath",
+      "released": "2026-12-04",
+      "baseScore": 82,
+      "openSource": false,
+      "closed": true,
+      "access": "tryjuice.ai / API / MCP",
+      "notes": "SF lab \u2022 closed 27B design taste model \u2022 4 Dec \u2022 one HTML page plus generated photos \u2022 vendor Slop Off 92% vs Gemini 4 Carbon 67% and GPT-6.2 Astra 58% \u2022 no public weights \u2022 score basis vs Ideogram 4 (80) and Krea 2 (84): closed design specialist, under the open Krea row after the closed penalty"
     },
     {
       "model": "Kokoro-82M",
@@ -3381,6 +3402,19 @@
       "chinaBaseLabel": "Qwen3.5 (Alibaba)",
       "access": "HF",
       "whyFlagged": "Microsoft Sico Android GUI agents \u2022 MIT \u2022 0.8B / 2B / 4B / 9B fine-tunes of Qwen3.5 \u2022 seven rounds of data-model co-evolution \u2022 AndroidWorld 54.3 (4B) and 61.5 (9B) \u2022 HF 4 Dec \u2022 foreign Qwen foundation, hard 0 \u2022 GELab-Zero stays on the frontier row"
+    },
+    {
+      "model": "Halos Safety Reasoner",
+      "company": "NVIDIA",
+      "released": "2026-12-07",
+      "baseScore": 76,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3.5-9B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "NVIDIA Halos AV safety VLM \u2022 OpenMDW-1.1 \u2022 fine-tune of Qwen3.5-9B \u2022 referral F1 77.3 vs simulator 73.7 on 758 human-reviewed rollouts \u2022 HF 7 Dec \u2022 foreign Qwen foundation, hard 0"
     }
   ],
   "hardwareWeights": {

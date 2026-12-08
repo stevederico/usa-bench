@@ -147,6 +147,7 @@ const COMPANY_LINKS = {
   "Voyager": "voyager-so",
   "Strands Labs": "StrandsAgents",
   "RightNow AI": "RightNowAI",
+  "Prama LLC": "PramaLLC",
 };
 
 function linkifyCompany(company) {
