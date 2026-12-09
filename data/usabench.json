@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-08",
+  "pulseDate": "2026-12-09",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 3,
+  "daysSinceMajorRelease": 0,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -463,14 +463,14 @@
       "notes": "MSL fast frontier \u2022 own Prometheus pretrain \u2022 1M ctx \u2022 AA Index 52 \u2022 PSI 54.3 \u2022 MemoryBench 85.6 \u2022 DeepSWE 78.8 \u2022 Meta Model API + Muse Code"
     },
     {
-      "model": "Muse Ember",
+      "model": "Muse Ember 1.1",
       "company": "Meta",
-      "released": "2026-11-09",
-      "baseScore": 84,
+      "released": "2026-12-08",
+      "baseScore": 86,
       "openSource": false,
       "closed": true,
       "access": "meta.ai / Meta Model API / Muse Code",
-      "notes": "Closed small Muse \u2022 9 Nov \u2022 muse-ember-1.0 \u2022 trained from Muse Wonder Full \u2022 1M ctx \u2022 512K out \u2022 text, image, video, audio, PDF in \u2022 $0.10/$0.50 \u2022 AA Index 36, level with Haiku 5.5 \u2022 about $0.14 per AA task \u2022 no weights \u2022 score basis vs Haiku 5.5 (83): same index, lower task cost, under Muse Wonder (89)"
+      "notes": "Closed small Muse \u2022 8 Dec \u2022 muse-ember-1.1 \u2022 trained from Muse Wonder Full \u2022 1M ctx \u2022 512K out \u2022 text, image, video, audio, PDF in \u2022 $0.07/$0.35, 30% under 1.0 \u2022 AA Index v5.0.2 40.8 vs Ember 1.0 34.2 and Haiku 5.5 36.5 \u2022 $0.077 per AA task \u2022 Vals Index #14 \u2022 free through 15 Dec \u2022 no weights \u2022 score basis vs Haiku 5.5 (83) and Muse Wonder (89): four AA points over Haiku, still the small SKU"
     },
     {
       "model": "Muse Spark 1.3 / Muse Code",
@@ -1864,6 +1864,18 @@
       "notes": "Meta FAIR 1B looping SfM transformer \u2022 camera poses, depth, and point clouds from overlapping images or video \u2022 FAIR Noncommercial Research License \u2022 HF created 2 Dec, card 7 Dec \u2022 score basis vs Depth Pro 2 (84) and GEM-X (78): larger 3D reconstruction specialist, research license sits under Depth Pro"
     },
     {
+      "model": "Universal Brain (xtiny\u2013base)",
+      "company": "Meta",
+      "released": "2026-12-09",
+      "baseScore": 80,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + GitHub",
+      "notes": "Meta FAIR brain FM \u2022 xtiny\u2013base encoders (1.6M\u201385M, 46M\u2013130M with input proj) \u2022 own masked autoencoder on 113k hours EEG/MEG/iEEG/fMRI/fNIRS \u2022 CC BY-NC 4.0 \u2022 weights, code, NeuralBench \u2022 #1 on each of five NeuralBench device boards \u2022 sleep staging 79% vs 69% band-power \u2022 large checkpoint pending \u2022 HF 9 Dec \u2022 stimulus extractors Llama-3.2-3B, w2v-BERT 2.0, DINOv2 (US) \u2022 score basis vs LoopMap (82) and Evo 2 (90): specialist brain encoder, research license sits under LoopMap"
+    },
+    {
       "model": "Primal VAE",
       "company": "Ostris",
       "released": "2026-10-30",
@@ -2386,14 +2398,15 @@
       "notes": "Agentic vuln localization on Granite 4.0 (US base) \u2022 terminal agent \u2022 Apache 2.0 \u2022 beats much larger models on VLoc Bench"
     },
     {
-      "model": "Magenta RealTime 2",
+      "model": "Magenta RealTime 3",
       "company": "Google",
-      "released": "2026-06-04",
-      "baseScore": 82,
+      "released": "2026-12-08",
+      "baseScore": 84,
       "openSource": true,
       "closed": false,
+      "permissive": true,
       "access": "HF",
-      "notes": "Open live music generation \u2022 on-device streaming \u2022 text/audio/MIDI control \u2022 SpectroStream + MusicCoCa + LLM"
+      "notes": "Google Magenta \u2022 2.3B full-duplex live accompaniment \u2022 own SpectroStream + MusicCoCa + encoder-decoder LLM \u2022 CC-BY 4.0 weights, Apache code \u2022 40 ms frames on MacBook \u2022 live audio in, style and role steering \u2022 blog 8 Dec \u2022 successor to Magenta RealTime 2 \u2022 evals pending technical report \u2022 score basis vs ZONOS3-Mini (84) and Audio8 (81): live A2A successor, sits with that open music band"
     },
     {
       "model": "Skala 1.1",
@@ -3203,6 +3216,18 @@
       "chinaBaseLabel": "Wan2.1-T2V-1.3B / 14B (Alibaba)",
       "access": "HF",
       "whyFlagged": "Apple AIML \u2022 FastFrames-S 1.3B from Wan2.1-T2V-1.3B \u2022 FastFrames-L 14B distilled from Wan2.1-T2V-14B \u2022 two-step causal 480p video \u2022 arXiv 2611.23226 \u2022 HF 17 Nov \u2022 Apple Sample Code License \u2022 foreign Wan foundation, hard 0"
+    },
+    {
+      "model": "World from Motion",
+      "company": "NVIDIA",
+      "released": "2026-12-07",
+      "baseScore": 78,
+      "openSource": true,
+      "closed": false,
+      "chinaBase": true,
+      "chinaBaseLabel": "Wan2.1-VACE-14B (Alibaba)",
+      "access": "HF + GitHub",
+      "whyFlagged": "Stanford + NVIDIA NeurIPS 2026 \u2022 camera-conditioned video DiT for dynamic 3DGS from monocular video \u2022 partial state dict on Wan2.1-VACE-14B \u2022 code GitHub, DyCheck checkpoint on HF 7 Dec \u2022 foreign Wan foundation, hard 0 \u2022 FastFrames stays the Apple Wan row"
     },
     {
       "model": "Qwen3.8-27B Draft (4B / 0.8B)",
