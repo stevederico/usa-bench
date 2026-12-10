@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-09",
+  "pulseDate": "2026-12-10",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 0,
+  "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -318,14 +318,14 @@
       "notes": "Closed Gemini 4 audio \u2022 2 Dec \u2022 Live 3x faster than 3.8 Live, 0.39s first audio \u2022 Tau Voice v2 79.6% at high vs 3.8 Live 65.1% \u2022 Live Translate 70+ languages, start time under 2s \u2022 2,000+ voices \u2022 no weights \u2022 score basis vs GPT-Live 1.1 (84) and Grok Voice 3.0 (85): Gemini 4 live SKU, faster than 3.8 Live"
     },
     {
-      "model": "Gemini 3.8 + Nano Banana 2.1",
+      "model": "Gemini 3.8 + Nano Banana 3",
       "company": "Google",
-      "released": "2026-10-06",
+      "released": "2026-12-08",
       "baseScore": 86,
       "openSource": false,
       "closed": true,
-      "access": "gemini.google.com",
-      "notes": "3.8 Flash (Sep 2) \u2022 Nano Banana 2.1 (Oct 6) \u2022 use Gemma 4 for open"
+      "access": "gemini.google.com / Gemini API / AI Studio",
+      "notes": "3.8 Flash (Sep 2) \u2022 Nano Banana 3 (8 Dec) \u2022 object edits, layers, transparency, 8K upscale \u2022 $0.034/1K same as 2.1 \u2022 Gemini app / API / Flow \u2022 no weights \u2022 use Gemma 4 for open \u2022 score basis vs GPT Image 2.6 (85) and Ideogram 4.6 (84): Google image SKU"
     },
     {
       "model": "Genie 4",
@@ -652,14 +652,14 @@
       "notes": "GPT Image 2.6 Flare + Sunburst (4 Nov) \u2022 GIFs, markup, SVG \u2022 50% faster than 2.5 \u2022 Sora 2 video line \u2022 closed API \u2022 score basis vs Imagine Video 1.5 (85): same closed image band"
     },
     {
-      "model": "Midjourney",
+      "model": "Midjourney V9",
       "company": "Midjourney",
-      "released": "2026-05-01",
-      "baseScore": 82,
+      "released": "2026-12-09",
+      "baseScore": 83,
       "openSource": false,
       "closed": true,
       "access": "midjourney.com",
-      "notes": "Image \u2022 closed"
+      "notes": "Closed V9 image models 9 Dec \u2022 live preview, 4K upscaler, thinking mode, typography \u2022 default on web and Discord \u2022 no public weights \u2022 score basis vs GPT Image 2.6 (85) and Nano Banana 3 (86): closed image flagship, no API"
     },
     {
       "model": "Runway Gen-4",
@@ -1478,14 +1478,16 @@
       "notes": "Open expressive TTS (MIT) \u2022 zero-shot cloning \u2022 \u26a0\ufe0f aging"
     },
     {
-      "model": "Ideogram 4",
+      "model": "Ideogram 4.6",
       "company": "Ideogram",
-      "released": "2026-05-01",
-      "baseScore": 80,
-      "openSource": false,
-      "closed": true,
-      "access": "ideogram.ai",
-      "notes": "Closed text-to-image flagship \u2022 US company \u2022 strong typography"
+      "released": "2026-12-09",
+      "baseScore": 84,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + ideogram.ai",
+      "notes": "SF lab \u2022 9.3B flow-matching DiT \u2022 Ideogram 4.6 Non-Commercial ($1M revenue cap) \u2022 precise edit plus T2I to 4K \u2022 HF 9 Dec \u2022 Rapidata multi-step edit #1 is hosted Precise Edit, Dev differs \u2022 frozen Qwen3-VL-8B text encoder bundled, drawing weights are US \u2022 score basis vs Krea 2 (84) and P-JiT 21K (80): open Ideogram editor, same band as Krea"
     },
     {
       "model": "Juice-1",
@@ -1935,6 +1937,18 @@
       "closed": false,
       "access": "HF",
       "notes": "Open Segment Anything 3D objects reconstruction"
+    },
+    {
+      "model": "Grog3D",
+      "company": "Meta",
+      "released": "2026-11-26",
+      "baseScore": 84,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF",
+      "notes": "Meta FAIR 3D scene generator \u2022 1.35B flow models \u2022 unposed images to mesh \u2022 VGGT-\u03a9 points plus TRELLIS.2 (US) plus DINOv3 (US) \u2022 FAIR Noncommercial Research License \u2022 HF created 26 Nov, card 10 Dec \u2022 score basis vs TRELLIS.2-4B (86) and SAM 3D Objects (88): scene-level sparse-view sibling, under those rows"
     },
     {
       "model": "NLLB-200 distilled 600M",
@@ -2483,6 +2497,20 @@
       "foreignTeacher": true,
       "foreignTeacherLabel": "OCRia-1 (Qwen3.5-4B fine-tune) labels as distillation teacher",
       "whyFlagged": "SF lab \u2022 8.1M ONNX CPU document parser \u2022 own tiny arch (depthwise detector, CTC recognizers, LayoutNet) \u2022 ParseBench-2 59.2 vs Indra 55.1 vs Marker 52.5 \u2022 27.8 pg/s on 16 vCPUs \u2022 Open RAIL-M ($2M commercial cap) \u2022 blog and HF 23 Nov \u2022 distilled with OCRia-1 labels, noted, soft \u221215 (not hard 0) \u2022 score basis vs Chandra OCR 2 (84) and Surya OCR 2.5 (82): tiny CPU pipeline that beats Indra, sits under the 4B/689M OCR rows"
+    },
+    {
+      "model": "SPECTER3 (small / base)",
+      "company": "Ai2 (allenai)",
+      "released": "2026-12-08",
+      "baseScore": 88,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": true,
+      "permissive": true,
+      "foreignTeacher": true,
+      "foreignTeacherLabel": "zerank-2 (Qwen3-4B reranker) distillation scores",
+      "access": "HF",
+      "whyFlagged": "Ai2 scientific and patent embed \u2022 270M / 0.6B fine-tunes of Microsoft Harrier (US) \u2022 Apache 2.0 \u2022 32K \u2022 SPECTER-Bench nDCG@10 0.828 (base) vs SPECTER2 0.721 vs Harrier-0.6B 0.792 \u2022 Recall@100 82.4 vs 67.1 \u2022 weights, SPECTER-Bench, and eval code 8 Dec \u2022 distilled from zerank-2 (Qwen3-4B reranker), noted, soft \u221215 (not hard 0) \u2022 score basis vs Nomic Embed v2 (90) and EmbeddingGemma 2 (88): specialist search embed, Harrier US base"
     }
   ],
   "flagged": [
@@ -3440,6 +3468,19 @@
       "chinaBaseLabel": "Qwen3.5-9B (Alibaba)",
       "access": "HF",
       "whyFlagged": "NVIDIA Halos AV safety VLM \u2022 OpenMDW-1.1 \u2022 fine-tune of Qwen3.5-9B \u2022 referral F1 77.3 vs simulator 73.7 on 758 human-reviewed rollouts \u2022 HF 7 Dec \u2022 foreign Qwen foundation, hard 0"
+    },
+    {
+      "model": "SPECTER3-large / late",
+      "company": "Ai2 (allenai)",
+      "released": "2026-12-08",
+      "baseScore": 78,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Octen-Embedding-4B (Qwen3-Embedding-4B) / pplx-embed-v2-late (Qwen3.5)",
+      "access": "HF",
+      "whyFlagged": "Ai2 SPECTER3 4B large on Octen-Embedding-4B (Qwen3-Embedding-4B) plus 0.6B late on pplx-embed-v2-late (Qwen3.5) \u2022 Apache 2.0 \u2022 HF 8 Dec \u2022 foreign Qwen foundation, hard 0 \u2022 SPECTER3-small/base stay on the frontier row"
     }
   ],
   "hardwareWeights": {

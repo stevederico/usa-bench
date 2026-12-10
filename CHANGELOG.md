@@ -4,6 +4,15 @@
 - Add ten US open-weight models (Nomic Embed v2, Evo 2, Essential Rnj-1, Foundation-Sec-8B, Orpheus TTS, Ultravox, YOLO11, DBRX, StripedHyena/RedPajama, Bark)
 - Link ten more companies to Hugging Face orgs
 
+0.94.0
+
+  Add Ideogram 4.6
+  Add SPECTER3 family
+  Add Grog3D
+  Update Nano Banana
+  Update Midjourney V9
+  Advance December pulse
+
 0.93.0
 
   Add Universal Brain

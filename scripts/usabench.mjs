@@ -38,6 +38,7 @@ const ACCESS_LINKS = {
   "heygen.com": "https://heygen.com",
   "mirendil.com": "https://mirendil.com",
   "krea.ai": "https://krea.ai",
+  "ideogram.ai": "https://ideogram.ai",
   "platform.reflection.ai": "https://platform.reflection.ai",
   "console.liquid.ai": "https://console.liquid.ai",
 };
@@ -148,6 +149,7 @@ const COMPANY_LINKS = {
   "Strands Labs": "StrandsAgents",
   "RightNow AI": "RightNowAI",
   "Prama LLC": "PramaLLC",
+  "Ideogram": "ideogram-ai",
 };
 
 function linkifyCompany(company) {
