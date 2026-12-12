@@ -1,5 +1,5 @@
 {
-  "pulseDate": "2026-12-11",
+  "pulseDate": "2026-12-12",
   "pulseLabel": "December 2026",
   "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
@@ -236,6 +236,16 @@
       "closed": true,
       "access": "ChatGPT Work / Codex / API",
       "notes": "Closed flagship \u2022 17 Nov \u2022 gpt-6.2-astra \u2022 1.05M ctx \u2022 $8/$40, 20% under GPT-6 Astra \u2022 AA Index 62 vs Fable 5.2 65 and Carbon 60 \u2022 first public High self-improvement rating \u2022 Critical cyber \u2022 no weights \u2022 score basis vs Fable 5.2 (93) and Carbon (91): three AA points under Fable, two over Carbon"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "company": "OpenAI",
+      "released": "2026-12-11",
+      "baseScore": 93,
+      "openSource": false,
+      "closed": true,
+      "access": "ChatGPT Work / Codex / API",
+      "notes": "Closed flagship \u2022 11 Dec \u2022 gpt-6.3-astra \u2022 1.05M ctx \u2022 $8/$40 same as 6.2 Astra \u2022 native audio and video \u2022 persistent mode up to 24h \u2022 3\u00d7 Plus/Pro/Business usage vs 6.2 \u2022 25% faster API \u2022 Terminal-Bench 4.1 67.3 vs Fable 5.2 65.8 vs Neon 61.2 \u2022 Vals Index v2.3 71.7 vs Fable 70.4 vs Neon 69.8 \u2022 Vals Code Migration 89.6 vs Fable 85.8 \u2022 Critical cyber, High self-improvement \u2022 no weights \u2022 score basis vs Fable 5.2 (93) and GPT-6.2 Astra (92): leads OpenAI coding tables, Silicon Report 0.8 AA under Fable"
     },
     {
       "model": "GPT-6.2 Sol",
@@ -2341,10 +2351,10 @@
       "closed": false,
       "permissive": true,
       "access": "HF + Tinker",
-      "notes": "SF lab \u2022 26.4B/3.4B looped MoE (5.4B effective active) \u2022 own US pretrain from the Inkling 2 ladder, then prune 384\u2192128 experts and heal from a larger internal Inkling \u2022 1M ctx \u2022 image in/text out \u2022 Apache 2.0 weights 20 Nov (NVFP4 native, MXFP8 last four layers, ~20GB) \u2022 AA Index 20.1 \u2022 DeepSWE 48.2 \u2022 SWE-V 79.2 \u2022 SWEBench Pro v2 Hard 77.9 \u2022 Vals Index 46.5 \u2022 TML-d24-varloop-research sibling \u2022 score basis vs Inkling 2 Small (86) and SWE-2 Flash (84): leads open models under 100B on DeepSWE, trails Small on AA",
+      "notes": "SF lab \u2022 26.4B/3.4B looped MoE (5.4B effective active) \u2022 own US pretrain from the Inkling 2 ladder, then prune 384\u2192128 experts and heal from a larger internal Inkling \u2022 1M ctx \u2022 image in/text out \u2022 Apache 2.0 weights 20 Nov (NVFP4 native, MXFP8 last four layers, ~20GB) \u2022 Base checkpoint Apache 2.0 11 Dec (research, no SFT/RL) \u2022 AA Index 20.1 \u2022 DeepSWE 48.2 \u2022 SWE-V 79.2 \u2022 SWEBench Pro v2 Hard 77.9 \u2022 Vals Index 46.5 \u2022 TML-d24-varloop-research sibling \u2022 score basis vs Inkling 2 Small (86) and SWE-2 Flash (84): leads open models under 100B on DeepSWE, trails Small on AA",
       "foreignTeacher": true,
       "foreignTeacherLabel": "SFT mix similar to Inkling 2 Small (Kimi K3 trajectories in H3/H4) plus on-policy distillation",
-      "whyFlagged": "SF lab \u2022 26.4B/3.4B looped MoE \u2022 own US pretrain claimed \u2022 Apache 2.0 weights 20 Nov \u2022 AA Index 20.1 \u2022 DeepSWE 48.2 \u2022 SFT mix similar to Inkling 2 Small including Kimi K3 trajectories, noted, soft \u221215 (not hard 0)"
+      "whyFlagged": "SF lab \u2022 26.4B/3.4B looped MoE \u2022 own US pretrain claimed \u2022 Apache 2.0 weights 20 Nov \u2022 Base checkpoint Apache 2.0 11 Dec (research, no SFT/RL) \u2022 AA Index 20.1 \u2022 DeepSWE 48.2 \u2022 SFT mix similar to Inkling 2 Small including Kimi K3 trajectories, noted, soft \u221215 (not hard 0)"
     },
     {
       "model": "Inkling",
@@ -2672,15 +2682,15 @@
       "whyFlagged": "4B hybrid computer-use post-train of Mage-VL \u2022 Mage-ViT from-scratch but the language backbone is Qwen3-4B \u2022 Apache 2.0 \u2022 OSWorld-Verified 66.0 \u2022 HF 30 Oct \u2022 foreign language foundation, hard 0"
     },
     {
-      "model": "Clef / Clef-flash / Omni",
+      "model": "Clef-2 / Clef / Omni",
       "company": "Cloudflare",
-      "released": "2026-10-09",
-      "baseScore": 76,
+      "released": "2026-12-08",
+      "baseScore": 78,
       "openSource": true,
       "chinaBase": true,
-      "chinaBaseLabel": "Qwen3.8 + Qwen3-Omni (Alibaba)",
+      "chinaBaseLabel": "Qwen4-35B-A3B / Qwen3.8 / Qwen3-Omni (Alibaba)",
       "access": "HF",
-      "whyFlagged": "Open decision models, Apache 2.0 \u2022 Clef 27B and Clef-flash 9B on Qwen3.8 \u2022 Clef-omni 30B-A3B (9 Oct) post-train of Qwen3-Omni \u2022 text, image, audio, video"
+      "whyFlagged": "Open decision models, Apache 2.0 \u2022 Clef-2 57B on Qwen4-35B-A3B (HF 8 Dec, card 11 Dec) \u2022 Clef 27B and Clef-flash 9B on Qwen3.8 \u2022 Clef-omni 30B-A3B (9 Oct) post-train of Qwen3-Omni \u2022 Clef-2 Decision Index GPQA-D 71.9 vs Clef 48.5 vs d1.3-ultra 57.1 \u2022 foreign Qwen foundation, hard 0"
     },
     {
       "model": "Clairic / Clairic-flash",
