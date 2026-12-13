@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-12",
+  "pulseDate": "2026-12-13",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 1,
+  "daysSinceMajorRelease": 2,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -2064,14 +2064,14 @@
       "notes": "Open decision models on LFM2.5 \u2022 d1-3B text+vision \u2022 d1-omni-600M text+image or audio \u2022 one forward pass, zero output tokens \u2022 Decision Index 48.57 \u2022 LFM Open License"
     },
     {
-      "model": "d1.3-ultra",
+      "model": "d1.3 / d1.3-ultra",
       "company": "Liquid AI",
-      "released": "2026-11-27",
+      "released": "2026-12-11",
       "baseScore": 93,
       "openSource": false,
       "closed": true,
       "access": "console.liquid.ai",
-      "notes": "Closed decision flagship \u2022 27 Nov \u2022 d1.3-ultra at $0.042 per 1M input, d1.2 still $0.02 \u2022 text, image, and audio \u2022 rankings, picture/audio extraction, audio time spans \u2022 AA Decision Index v2.1 76 (Liquid 76.4), tied with bison-1 \u2022 191 ms \u2022 66K \u2022 $0 output \u2022 console today, OpenRouter and Vercel soon \u2022 no weights \u2022 score basis vs bison-1 (93) and Open d1 (89): ties bison on AA, stays closed"
+      "notes": "Closed decision family \u2022 11 Dec d1.3 at $0.02 per 1M plus 27 Nov d1.3-ultra at $0.042 \u2022 same d1.3-ultra recipe on the fast SKU \u2022 text, image, and audio \u2022 policy/guide/contract, rank/top-k, picture/audio extraction, audio time spans \u2022 AA Decision Index v2.1 76 (Liquid 76.4) on ultra, tied with bison-1 \u2022 66K \u2022 $0 output \u2022 console today, OpenRouter and Vercel soon \u2022 no weights \u2022 score basis vs bison-1 (93) and Open d1 (89): ties bison on AA, stays closed"
     },
     {
       "model": "bison-1 / groundhog-1",
