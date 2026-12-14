@@ -4,6 +4,13 @@
 - Add ten US open-weight models (Nomic Embed v2, Evo 2, Essential Rnj-1, Foundation-Sec-8B, Orpheus TTS, Ultravox, YOLO11, DBRX, StripedHyena/RedPajama, Bark)
 - Link ten more companies to Hugging Face orgs
 
+0.98.0
+
+  Add SimpleFold2
+  Add KERMT v2.1
+  Flag EgoHand
+  Advance December pulse
+
 0.97.0
 
   Update d1.3 family

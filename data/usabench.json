@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-13",
+  "pulseDate": "2026-12-14",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 2,
+  "daysSinceMajorRelease": 3,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -936,6 +936,29 @@
       "permissive": true,
       "access": "HF + NGC",
       "notes": "NVIDIA BioNeMo codon-level RNA FM \u2022 5B Encodon + CDWT sibling \u2022 5\u00d7 prior 1B \u2022 NVIDIA Open Model License \u2022 code Apache \u2022 GTC Washington 1 Dec \u2022 ClinVar synonymous AUROC lead in the family \u2022 frozen-embed TE/expression Spearman ~0.72\u20130.73 \u2022 score basis vs RFD4-Proteina (86) and Evo 2 (90): larger codon specialist, sits with that bio band"
+    },
+    {
+      "model": "SimpleFold2",
+      "company": "Apple",
+      "released": "2026-12-08",
+      "baseScore": 86,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "GitHub",
+      "notes": "Apple AIML transformer co-folding \u2022 3.3B plus 856M/411M/155M \u2022 protein/DNA/RNA/ligand complexes \u2022 ordinary attention+MLP, no AlphaFold pair stack \u2022 PyTorch GPU + MLX Apple silicon \u2022 code MIT, weights Apple research-only \u2022 arXiv 2612.08478 \u2022 GitHub 8 Dec \u2022 score basis vs CellGemma (87) and RFD4-Proteina (86): 3B co-folding specialist, research license sits with that bio band"
+    },
+    {
+      "model": "KERMT v2.1",
+      "company": "NVIDIA",
+      "released": "2026-12-11",
+      "baseScore": 84,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF + NGC",
+      "notes": "NVIDIA BioNeMo contrastive graph-transformer ADMET FM \u2022 70M from-scratch pretrain on 10.06M molecules \u2022 NVIDIA Open Model License \u2022 code Apache \u2022 v2.1 11 Dec \u2022 CYP-extended corpus plus padding-row fix vs v2.0 \u2022 score basis vs CodonFM 5B (87) and Ising-Decoder Ultra (80): smaller chemistry specialist, sits under the codon row"
     },
     {
       "model": "Foundation-Sec-8B",
@@ -3513,6 +3536,18 @@
       "chinaBaseLabel": "Octen-Embedding-4B (Qwen3-Embedding-4B) / pplx-embed-v2-late (Qwen3.5)",
       "access": "HF",
       "whyFlagged": "Ai2 SPECTER3 4B large on Octen-Embedding-4B (Qwen3-Embedding-4B) plus 0.6B late on pplx-embed-v2-late (Qwen3.5) \u2022 Apache 2.0 \u2022 HF 8 Dec \u2022 foreign Qwen foundation, hard 0 \u2022 SPECTER3-small/base stay on the frontier row"
+    },
+    {
+      "model": "EgoHand v2 EA",
+      "company": "NVIDIA",
+      "released": "2026-12-08",
+      "baseScore": 76,
+      "openSource": true,
+      "closed": false,
+      "chinaBase": true,
+      "chinaBaseLabel": "Cosmos3-Nano (Qwen3-VL-8B-Instruct + Wan2.2 VAE)",
+      "access": "HF",
+      "whyFlagged": "NVIDIA ego-hand early access \u2022 finetune of Cosmos3-Nano \u2022 HF 8 Dec \u2022 Cosmos3-Nano pairs Qwen3-VL-8B-Instruct with Wan2.2 VAE latents \u2022 foreign weight foundation, hard 0 \u2022 Cosmos3-Super / Edge stay on the frontier row"
     }
   ],
   "hardwareWeights": {
