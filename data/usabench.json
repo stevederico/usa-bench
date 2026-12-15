@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-14",
+  "pulseDate": "2026-12-15",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 3,
+  "daysSinceMajorRelease": 4,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -1823,6 +1823,17 @@
       "notes": "Monocular video to SOMA body motion \u2022 46.8M temporal transformer \u2022 own NVIDIA weights \u2022 NVIDIA Open Model License \u2022 Apache 2.0 code \u2022 HF and GitHub 30 Oct \u2022 internal W-MPJPE 100.2 mm \u2022 score basis vs MotionBricks (83): smaller pose estimator, under that motion generator"
     },
     {
+      "model": "SceneFields",
+      "company": "NVIDIA",
+      "released": "2026-12-12",
+      "baseScore": 76,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF",
+      "notes": "12M shared stereo perception \u2022 own CNN-Transformer \u2022 disparity, object/instance seg, robot ROI \u2022 NVIDIA Open Model License \u2022 TensorRT \u2022 1280x720 \u2022 nine robot heads \u2022 HF 12 Dec \u2022 no public bench scores \u2022 score basis vs GEM-X (78) and MotionBricks (83): smaller robot-perception specialist, under those motion rows"
+    },
+    {
       "model": "STRATA",
       "company": "NVIDIA",
       "released": "2026-11-02",
@@ -3548,6 +3559,31 @@
       "chinaBaseLabel": "Cosmos3-Nano (Qwen3-VL-8B-Instruct + Wan2.2 VAE)",
       "access": "HF",
       "whyFlagged": "NVIDIA ego-hand early access \u2022 finetune of Cosmos3-Nano \u2022 HF 8 Dec \u2022 Cosmos3-Nano pairs Qwen3-VL-8B-Instruct with Wan2.2 VAE latents \u2022 foreign weight foundation, hard 0 \u2022 Cosmos3-Super / Edge stay on the frontier row"
+    },
+    {
+      "model": "Realtime1-Mini",
+      "company": "Fish Audio",
+      "released": "2026-12-14",
+      "baseScore": 86,
+      "openSource": true,
+      "closed": false,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3.5-35B-A3B + Qwen3-Omni-30B-A3B-Captioner (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "Palo Alto full-duplex voice agent \u2022 35B/3B Thinker plus ATD \u2022 Fish Audio Community License \u2022 S2S Index 84.9 \u2022 MMSU 84.3 \u2022 blog 14 Dec \u2022 language backbone Qwen3.5-35B-A3B, audio encoder from Qwen3-Omni Captioner \u2022 foreign weight foundation, hard 0 \u2022 Drama 3 stays flagged on the same Qwen3.5 backbone"
+    },
+    {
+      "model": "O11y-1 Flash",
+      "company": "Grafana Labs",
+      "released": "2026-12-09",
+      "baseScore": 78,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3.8-27B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "NYC observability VLM \u2022 LoRA on Qwen3.8-27B \u2022 Apache 2.0 \u2022 o11y-bench 1.1 Pass^3 81.3 vs base 64.1 \u2022 Grafana MCP \u2022 HF 9 Dec \u2022 foreign Qwen foundation, hard 0"
     }
   ],
   "hardwareWeights": {

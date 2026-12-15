@@ -150,6 +150,7 @@ const COMPANY_LINKS = {
   "RightNow AI": "RightNowAI",
   "Prama LLC": "PramaLLC",
   "Ideogram": "ideogram-ai",
+  "Grafana Labs": "grafanalabs",
 };
 
 function linkifyCompany(company) {
