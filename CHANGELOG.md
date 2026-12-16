@@ -4,6 +4,16 @@
 - Add ten US open-weight models (Nomic Embed v2, Evo 2, Essential Rnj-1, Foundation-Sec-8B, Orpheus TTS, Ultravox, YOLO11, DBRX, StripedHyena/RedPajama, Bark)
 - Link ten more companies to Hugging Face orgs
 
+0.100.0
+
+  Add Decision 8B
+  Update Gemini Decision
+  Add Lyria 4
+  Add FLiTo
+  Flag Qwen4 NVFP4
+  Update GLiDE
+  Advance December pulse
+
 0.99.0
 
   Add SceneFields

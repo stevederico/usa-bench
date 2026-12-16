@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-15",
+  "pulseDate": "2026-12-16",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 4,
+  "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -378,14 +378,14 @@
       "notes": "Closed VLA \u2022 10 Nov \u2022 partner rollout \u2022 200-task dexterity eval \u2022 30 to 100% higher success than prior baselines \u2022 Apollo 2 kitting 96% on Mercedes-Benz lines \u2022 trained with Gemini 4 Argon sim data \u2022 no weights \u2022 score basis vs Gemini Robotics ER 2 (84) and GR00T-N1.7 (88): newer action model, still closed and partner-only"
     },
     {
-      "model": "Gemini Decision 1",
+      "model": "Gemini Decision 2",
       "company": "Google",
-      "released": "2026-11-11",
-      "baseScore": 81,
+      "released": "2026-12-15",
+      "baseScore": 94,
       "openSource": false,
       "closed": true,
       "access": "Gemini API / AI Studio",
-      "notes": "Closed decision model \u2022 11 Nov \u2022 gemini-decision-1 \u2022 up to 1,000 yes/no, choice, or rubric scores in one pass \u2022 text, image, audio, video, PDF \u2022 256K \u2022 $0.10 per 1M input, $0 output \u2022 150\u2013250 ms \u2022 no weights \u2022 score basis vs Haiku 5.5 (83) and Muse Ember (84): specialist router, under the small general models"
+      "notes": "Closed decision model \u2022 15 Dec \u2022 gemini-decision-2 \u2022 AA Decision Index v2.1 79, ties GLiDE v1.3, 13 over Decision 1 \u2022 120\u2013170 ms \u2022 $0.10 per 1M input, $0 output \u2022 256K \u2022 text, image, audio, video, PDF \u2022 up to 1,000 questions per pass \u2022 AI Studio / Gemini for business preview \u2022 no weights \u2022 score basis vs d1.3-ultra (93) and bison-1 (93): three AA points over ultra, still closed"
     },
     {
       "model": "Microsoft-Decision-1.1",
@@ -395,7 +395,18 @@
       "openSource": false,
       "closed": true,
       "access": "Foundry / OpenRouter / Vercel",
-      "notes": "Closed decision scorer \u2022 17 Nov GA \u2022 post-train of Gemma 4 26B-A4B (US) \u2022 text and image \u2022 AA Decision Index v2.1 68, six over Decision-1 \u2022 123 ms vs 274 ms on 1.0 \u2022 $0.042 per 1M input, $0 output \u2022 32K \u2022 no weights \u2022 score basis vs Gemini Decision 1 (81) and Liquid d1.3-ultra (93): ahead of Gemini on that index, trails d1.3-ultra (76)"
+      "notes": "Closed decision scorer \u2022 17 Nov GA \u2022 post-train of Gemma 4 26B-A4B (US) \u2022 text and image \u2022 AA Decision Index v2.1 68, six over Decision-1 \u2022 123 ms vs 274 ms on 1.0 \u2022 $0.042 per 1M input, $0 output \u2022 32K \u2022 no weights \u2022 score basis vs Gemini Decision 2 (94) and Liquid d1.3-ultra (93): ahead of Gemini Decision 1 on that index, trails Decision 2 and d1.3-ultra"
+    },
+    {
+      "model": "Nemotron 3.5 Decision 8B",
+      "company": "NVIDIA",
+      "released": "2026-12-15",
+      "baseScore": 87,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF + NGC",
+      "notes": "Open 8.49B decision model \u2022 15 Dec \u2022 post-train of Nemotron-Labs-Diffusion-8B (US) \u2022 OpenMDW-1.1 \u2022 128K \u2022 one-pass choice / yes-no / score \u2022 AA Decision Index v2.1 66 (NVFP4 throughput) \u2022 Decision Index 0.4.1 Full 56.53 \u2022 BF16 + NVFP4 \u2022 NeMo AutoModel recipe \u2022 score basis vs bison-1 (93) and Microsoft-Decision-1.1 (83): open 8B at AA 66, under bison's 76, ahead of closed Microsoft on access"
     },
     {
       "model": "Gemini Robotics ER 2",
@@ -2016,6 +2027,18 @@
       "notes": "Meta FAIR 3D scene generator \u2022 1.35B flow models \u2022 unposed images to mesh \u2022 VGGT-\u03a9 points plus TRELLIS.2 (US) plus DINOv3 (US) \u2022 FAIR Noncommercial Research License \u2022 HF created 26 Nov, card 10 Dec \u2022 score basis vs TRELLIS.2-4B (86) and SAM 3D Objects (88): scene-level sparse-view sibling, under those rows"
     },
     {
+      "model": "FLiTo",
+      "company": "Apple",
+      "released": "2026-12-14",
+      "baseScore": 85,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + GitHub",
+      "notes": "Apple AIML one-step image-to-3D \u2022 1-step plus 4-step and LiTo teacher \u2022 3D Gaussians and meshes \u2022 0.2s B200 / 3.2s M5 Max \u2022 Apple Machine Learning Research Model license \u2022 code MIT-style recipes on GitHub \u2022 HF 14 Dec \u2022 score basis vs TRELLIS.2-4B (86) and Grog3D (84): one-step specialist, research license sits with that 3D band"
+    },
+    {
       "model": "NLLB-200 distilled 600M",
       "company": "Meta",
       "released": "2022-07-01",
@@ -2487,6 +2510,16 @@
       "permissive": true,
       "access": "HF",
       "notes": "Google Magenta \u2022 2.3B full-duplex live accompaniment \u2022 own SpectroStream + MusicCoCa + encoder-decoder LLM \u2022 CC-BY 4.0 weights, Apache code \u2022 40 ms frames on MacBook \u2022 live audio in, style and role steering \u2022 blog 8 Dec \u2022 successor to Magenta RealTime 2 \u2022 evals pending technical report \u2022 score basis vs ZONOS3-Mini (84) and Audio8 (81): live A2A successor, sits with that open music band"
+    },
+    {
+      "model": "Lyria 4",
+      "company": "Google",
+      "released": "2026-12-15",
+      "baseScore": 85,
+      "openSource": false,
+      "closed": true,
+      "access": "Flow Music / Gemini API / AI Studio",
+      "notes": "Closed music model \u2022 15 Dec \u2022 song outline then generate \u2022 audio references, stem edit, lyric translation \u2022 tracks to 5 min \u2022 Flow Music / Gemini API / AI Studio / Gemini app Ultra \u2022 YouTube Dream Track \u2022 no weights \u2022 score basis vs Magenta RealTime 3 (84) and Nano Banana 3 (86): Google closed music SKU, Magenta stays the open live row"
     },
     {
       "model": "Skala 1.1",
@@ -3116,16 +3149,16 @@
       "whyFlagged": "Robotics data engine for GR00T-2 \u2022 captioner 27B and rewarder 27B post-trained on Qwen3.5-27B \u2022 TempSeg 9B LoRA on Qwen3.5-9B \u2022 NVIDIA OneWay Noncommercial \u2022 HF card date 15 Oct \u2022 foreign weight foundation, hard 0 \u2022 GR00T-N1.7 stays on the frontier row"
     },
     {
-      "model": "GLiDE v1.2",
+      "model": "GLiDE v1.3",
       "company": "Fastino",
-      "released": "2026-10-22",
+      "released": "2026-12-14",
       "baseScore": 83,
       "openSource": true,
       "closed": false,
       "chinaBase": true,
       "chinaBaseLabel": "Qwen3.8-27B (Alibaba)",
       "access": "HF + api.fastino.ai",
-      "whyFlagged": "SF lab \u2022 26B decision model \u2022 Fastino Community License \u2022 modified Qwen3.8-27B \u2022 text, JSON, and images \u2022 Decision Index 71.5 (vendor) \u2022 weights 22 Oct \u2022 foreign weight foundation, hard 0 \u2022 GLiNER2.5 stays on the frontier row"
+      "whyFlagged": "SF lab \u2022 27B decision model \u2022 Fastino Community License \u2022 modified Qwen3.8-27B \u2022 text, JSON, and images \u2022 AA Decision Index v2.1 79, ties Gemini Decision 2 \u2022 recurrent-depth v1.3 14 Dec, v1.2 weights 22 Oct \u2022 foreign weight foundation, hard 0 \u2022 GLiNER2.5 stays on the frontier row"
     },
     {
       "model": "FastH3 Omni",
@@ -3346,6 +3379,18 @@
       "chinaBaseLabel": "Qwen3.8-27B (Alibaba)",
       "access": "HF",
       "whyFlagged": "NVIDIA NVFP4 quantization-aware distill of Qwen3.8-27B \u2022 NVIDIA Open Model Agreement plus Qwen Apache \u2022 HF 4 Nov \u2022 GPQA-D 87.94 vs BF16 88.19 \u2022 foreign Qwen foundation, hard 0 \u2022 Qwen3.8-27B Draft stays a separate flagged row"
+    },
+    {
+      "model": "Qwen4-35B-A3B-NVFP4",
+      "company": "NVIDIA",
+      "released": "2026-12-14",
+      "baseScore": 74,
+      "openSource": true,
+      "closed": false,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen4-35B-A3B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "NVIDIA NVFP4 quant of Qwen4-35B-A3B \u2022 Apache 2.0 \u2022 HF 14 Dec \u2022 GPQA-D 86.70 vs BF16 86.53 \u2022 Terminal-Bench 2.1 85.67 vs 83.71 \u2022 foreign Qwen foundation, hard 0 \u2022 Qwen3.8-27B-NVFP4-QAD stays a separate flagged row"
     },
     {
       "model": "Lyra 2.0",
