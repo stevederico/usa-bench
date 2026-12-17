@@ -1,5 +1,5 @@
 {
-  "pulseDate": "2026-12-16",
+  "pulseDate": "2026-12-17",
   "pulseLabel": "December 2026",
   "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
@@ -318,14 +318,14 @@
       "notes": "Closed mid-flagship \u2022 18 Nov \u2022 gemini-4-neon \u2022 1M ctx \u2022 $3/$15 \u2022 AA Index 61 at xhigh, two over Carbon (59) and one under GPT-6.2 Astra (62) \u2022 Vals Index #2 70.9 \u2022 Coding Agent Index 58.6 \u2022 no weights \u2022 score basis vs Carbon (91) and Astra (92): two AA points over Carbon, one under Astra"
     },
     {
-      "model": "Gemini 4 Live / Live Translate",
+      "model": "Gemini Live 1 / Live Duplex 1",
       "company": "Google",
-      "released": "2026-12-02",
-      "baseScore": 86,
+      "released": "2026-12-16",
+      "baseScore": 88,
       "openSource": false,
       "closed": true,
-      "access": "gemini.google.com / Gemini Live API / AI Studio / Antigravity",
-      "notes": "Closed Gemini 4 audio \u2022 2 Dec \u2022 Live 3x faster than 3.8 Live, 0.39s first audio \u2022 Tau Voice v2 79.6% at high vs 3.8 Live 65.1% \u2022 Live Translate 70+ languages, start time under 2s \u2022 2,000+ voices \u2022 no weights \u2022 score basis vs GPT-Live 1.1 (84) and Grok Voice 3.0 (85): Gemini 4 live SKU, faster than 3.8 Live"
+      "access": "gemini.google.com / Gemini Live API / AI Studio",
+      "notes": "Closed Gemini audio \u2022 16 Dec \u2022 Live Duplex 1 first full-duplex, see/listen/talk at once \u2022 Live 1 production 70+ langs, 2,000+ voices \u2022 AA S2S #1 Duplex / #3 Live 1 \u2022 Tau-Bench 3.0 Voice 88.0 vs Gemini 4 Live 79.2 \u2022 Full-Duplex-Bench v1.5 88.4 \u2022 gemini-live-1 / gemini-live-duplex-1 \u2022 no weights \u2022 score basis vs GPT-Live 1.1 (84) and Grok Voice 3.0 (85): successor to Gemini 4 Live"
     },
     {
       "model": "Gemini Transcribe 1 / Transcribe Live 1",
@@ -386,6 +386,16 @@
       "closed": true,
       "access": "Gemini API / AI Studio",
       "notes": "Closed decision model \u2022 15 Dec \u2022 gemini-decision-2 \u2022 AA Decision Index v2.1 79, ties GLiDE v1.3, 13 over Decision 1 \u2022 120\u2013170 ms \u2022 $0.10 per 1M input, $0 output \u2022 256K \u2022 text, image, audio, video, PDF \u2022 up to 1,000 questions per pass \u2022 AI Studio / Gemini for business preview \u2022 no weights \u2022 score basis vs d1.3-ultra (93) and bison-1 (93): three AA points over ultra, still closed"
+    },
+    {
+      "model": "Gemini Titanium",
+      "company": "Google",
+      "released": "2026-12-16",
+      "baseScore": 91,
+      "openSource": false,
+      "closed": true,
+      "access": "Fairwind Beacon / Gemini API (vetted)",
+      "notes": "Closed frontier cyber \u2022 16 Dec \u2022 gemini-titanium \u2022 Fairwind Beacon \u2022 $6/$30 \u2022 SEC-bench Pro 92.2 vs Carbon 88.2 \u2022 CWE-Bench v2 SOTA \u2022 WebExploitBench v1.2 +14.6 vs Neon \u2022 ExploitBench PLUS 63.5 ACE \u2022 no weights \u2022 score basis vs GPT-6.2 Cyber (89) and Gemini 4 Carbon (91): dedicated cyber SKU, restricted Beacon access"
     },
     {
       "model": "Microsoft-Decision-1.1",
@@ -681,6 +691,16 @@
       "closed": true,
       "access": "API",
       "notes": "GPT Image 2.6 Flare + Sunburst (4 Nov) \u2022 GIFs, markup, SVG \u2022 50% faster than 2.5 \u2022 Sora 2 video line \u2022 closed API \u2022 score basis vs Imagine Video 1.5 (85): same closed image band"
+    },
+    {
+      "model": "Muse Video 2 / Muse Image 2",
+      "company": "Meta",
+      "released": "2026-12-16",
+      "baseScore": 87,
+      "openSource": false,
+      "closed": true,
+      "access": "Meta Model API / Muse / Meta AI",
+      "notes": "Closed MSL media \u2022 16 Dec \u2022 muse-video-2.0 4\u201330s 720p native audio $0.08/s \u2022 muse-image-2.0 $0.01/image \u2022 Arena video #1 at launch vs Gemini Omni 1.2 Flash \u2022 no weights \u2022 score basis vs Gemini Omni 1.2 Flash (85) and GPT Image 2.6 / Sora 2 (85): Meta media pair, still closed"
     },
     {
       "model": "Midjourney V9",
@@ -3629,6 +3649,19 @@
       "chinaBaseLabel": "Qwen3.8-27B (Alibaba)",
       "access": "HF",
       "whyFlagged": "NYC observability VLM \u2022 LoRA on Qwen3.8-27B \u2022 Apache 2.0 \u2022 o11y-bench 1.1 Pass^3 81.3 vs base 64.1 \u2022 Grafana MCP \u2022 HF 9 Dec \u2022 foreign Qwen foundation, hard 0"
+    },
+    {
+      "model": "Hydra 1 Flash",
+      "company": "Perplexity",
+      "released": "2026-12-16",
+      "baseScore": 82,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "GLM-5.3-Flash (Z.ai)",
+      "access": "HF",
+      "whyFlagged": "Perplexity 321B/8-of-288 MoE research agent \u2022 MIT \u2022 RL post-train of GLM-5.3-Flash \u2022 HF 16 Dec \u2022 WANDR K=4 80.6 \u2022 Vals Legal Research Bench v2 #1 open \u2022 foreign GLM foundation, hard 0"
     }
   ],
   "hardwareWeights": {
