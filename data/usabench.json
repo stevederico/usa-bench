@@ -1,5 +1,5 @@
 {
-  "pulseDate": "2026-12-17",
+  "pulseDate": "2026-12-18",
   "pulseLabel": "December 2026",
   "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
@@ -703,6 +703,16 @@
       "notes": "Closed MSL media \u2022 16 Dec \u2022 muse-video-2.0 4\u201330s 720p native audio $0.08/s \u2022 muse-image-2.0 $0.01/image \u2022 Arena video #1 at launch vs Gemini Omni 1.2 Flash \u2022 no weights \u2022 score basis vs Gemini Omni 1.2 Flash (85) and GPT Image 2.6 / Sora 2 (85): Meta media pair, still closed"
     },
     {
+      "model": "Muse Realtime Voice",
+      "company": "Meta",
+      "released": "2026-12-17",
+      "baseScore": 87,
+      "openSource": false,
+      "closed": true,
+      "access": "Meta Model API / LiveKit / Pipecat",
+      "notes": "Closed Muse speech-to-speech \u2022 17 Dec \u2022 muse-realtime-voice-1.0 \u2022 200+ voices, 11 langs \u2022 $0.02/min session \u2022 AA S2S 87 with Ember 1.0 Max \u2022 async agent delegation \u2022 no weights \u2022 score basis vs Gemini Live Duplex 1 (88) and GPT-Live 1.1 (84): Meta voice SKU, one AA point under Duplex"
+    },
+    {
       "model": "Midjourney V9",
       "company": "Midjourney",
       "released": "2026-12-09",
@@ -828,6 +838,17 @@
       "permissive": true,
       "access": "HF",
       "notes": "Santa Clara lab \u2022 preview speech model \u2022 Gemma 4 26B-A4B backbone (US) plus Whisper large-v3-turbo encoder (US) \u2022 MIT \u2022 text and tool calls, external TTS \u2022 EVA-A 51.27 \u2022 \u03c4-Voice 65.51 \u2022 LibriSpeech clean WER 2.23 \u2022 HF card 29 Oct \u2022 score basis vs Apriel-1.5 (82), Ultravox (80), and Granite Speech 5.0 (88): larger spoken-agent preview, under the open ASR leads"
+    },
+    {
+      "model": "Apriel Agent 26B-A4B Preview",
+      "company": "ServiceNow",
+      "released": "2026-12-15",
+      "baseScore": 86,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF",
+      "notes": "Santa Clara lab \u2022 15 Dec \u2022 26B/4B post-train of Gemma 4 26B-A4B-it (US) \u2022 MIT \u2022 64K post-train, 262K ctx \u2022 AutomationBench 38.83 tying Beam 1.0 \u2022 EnterpriseOps Gym v1.1 58.63 \u2022 \u03c4\u00b3-Banking 40.55 \u2022 StarShell 79.49 \u2022 HF 15 Dec \u2022 score basis vs Apriel Voice 27B (86) and Inkling 2 Mini (84): enterprise agent sibling, MIT Gemma 4"
     },
     {
       "model": "MolmoMotion 4B",
@@ -1404,6 +1425,18 @@
       "closed": false,
       "access": "HF",
       "notes": "Open 740M Gemma embedding \u2022 text + vision/video vectors \u2022 on-device retrieval"
+    },
+    {
+      "model": "EmbeddingGemma for Biomedicine",
+      "company": "Google",
+      "released": "2026-12-17",
+      "baseScore": 88,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + Kaggle + Gemini platform",
+      "notes": "Gemma 4 biomedical embed \u2022 17 Dec \u2022 740M unified, 270M text / 440M text+vision \u2022 768d, 8K \u2022 HAI-DEF \u2022 32 of 33 biomedical tasks vs specialist baselines \u2022 26 of 27 vs MedSigLIP \u2022 pairs with MedGemma 2 \u2022 HF google/embeddinggemma-biomed \u2022 score basis vs EmbeddingGemma 2 (88) and MedGemma 2 (89): health retrieval sibling of EmbeddingGemma 2"
     },
     {
       "model": "MedGemma 2",
@@ -2162,6 +2195,18 @@
       "notes": "Baseten SF lab \u2022 31B dense bison-1 on Gemma 4 31B (US) plus 26B/4B groundhog-1 on Gemma 4 26B-A4B (US) \u2022 MIT weights plus Apache Gemma \u2022 text and image \u2022 131K \u2022 $0.10 / $0.035 per 1M \u2022 AA Decision Index v2.1 76, tied with d1.3-ultra \u2022 Brier 0.14 \u2022 blog and HF 20 Nov \u2022 score basis vs d1.3-ultra (93) and Open d1 (89): open US Gemma 4, same AA as closed d1.3-ultra"
     },
     {
+      "model": "Nibbling",
+      "company": "Base Labs",
+      "released": "2026-12-15",
+      "baseScore": 85,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF",
+      "notes": "Baseten SF lab \u2022 15 Dec \u2022 594B/17B post-train of Inkling 2 Small (US) \u2022 Baseten Non-Commercial Research License \u2022 262K \u2022 15 unseen benches 44.5 vs Small 45.0 at 65% output tokens \u2022 SWE-bench Pro 59.0 vs 60.1 at 34K vs 53K \u2022 weights + Harbor envs + recipe \u2022 score basis vs Inkling 2 Small (86) and bison-1 (93): shorter-trace research post-train, NC license sits under Apache Small"
+    },
+    {
       "model": "Strands Decider v2",
       "company": "Strands Labs",
       "released": "2026-11-23",
@@ -2434,6 +2479,16 @@
       "whyFlagged": "SF lab \u2022 26.4B/3.4B looped MoE \u2022 own US pretrain claimed \u2022 Apache 2.0 weights 20 Nov \u2022 Base checkpoint Apache 2.0 11 Dec (research, no SFT/RL) \u2022 AA Index 20.1 \u2022 DeepSWE 48.2 \u2022 SFT mix similar to Inkling 2 Small including Kimi K3 trajectories, noted, soft \u221215 (not hard 0)"
     },
     {
+      "model": "Inkling Interaction",
+      "company": "Thinking Machines Lab",
+      "released": "2026-12-17",
+      "baseScore": 87,
+      "openSource": false,
+      "closed": true,
+      "access": "playground.thinkingmachines.ai (US preview)",
+      "notes": "Closed Inkling 2 realtime \u2022 17 Dec \u2022 410B/11.6B MoE \u2022 own US pretrain \u2022 voice, camera, screen \u2022 parallel fork decoding \u2022 AA S2S 86.9 standalone / 87.4 with Inkling 2 \u2022 \u03c4-Voice 2.0 78.9 / 88.4 \u2022 US playground, API waitlist \u2022 no weights \u2022 score basis vs Gemini Live Duplex 1 (88) and GPT-Live 1.1 (84): TML interaction SKU, still closed"
+    },
+    {
       "model": "Inkling",
       "company": "Thinking Machines Lab",
       "released": "2026-07-15",
@@ -2530,6 +2585,18 @@
       "permissive": true,
       "access": "HF",
       "notes": "Google Magenta \u2022 2.3B full-duplex live accompaniment \u2022 own SpectroStream + MusicCoCa + encoder-decoder LLM \u2022 CC-BY 4.0 weights, Apache code \u2022 40 ms frames on MacBook \u2022 live audio in, style and role steering \u2022 blog 8 Dec \u2022 successor to Magenta RealTime 2 \u2022 evals pending technical report \u2022 score basis vs ZONOS3-Mini (84) and Audio8 (81): live A2A successor, sits with that open music band"
+    },
+    {
+      "model": "DeFormer",
+      "company": "Meta",
+      "released": "2026-12-15",
+      "baseScore": 78,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + GitHub",
+      "notes": "Meta FAIR music source separation \u2022 15 Dec \u2022 155.8M paper / 152.5M DeFormer-M \u2022 12 instrument-family stems \u2022 CC BY-NC 4.0 \u2022 arXiv 2612.27220 \u2022 HF facebook/DeFormer \u2022 score basis vs Magenta RealTime 3 (84) and Voice Isolator (82): specialist stem separator, research license sits under those audio rows"
     },
     {
       "model": "Lyria 4",
