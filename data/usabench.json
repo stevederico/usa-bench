@@ -1,5 +1,5 @@
 {
-  "pulseDate": "2026-12-18",
+  "pulseDate": "2026-12-19",
   "pulseLabel": "December 2026",
   "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
@@ -451,15 +451,15 @@
       "notes": "MSL open-weights Muse Spark \u2022 816B-A42B MoE \u2022 1M ctx \u2022 text/image/video/audio in \u2022 Muse Model License (custom, gated) \u2022 weights only, no data/recipes \u2022 BF16 + NVFP4 \u2022 runs on 2x M5 Ultra Mac Studio via MLX \u2022 no foreign teacher disclosed"
     },
     {
-      "model": "Muse Glimmer 30B",
+      "model": "Muse Glimmer 1.5 30B",
       "company": "Meta",
-      "released": "2026-08-10",
-      "baseScore": 96,
+      "released": "2026-12-10",
+      "baseScore": 97,
       "openSource": true,
       "closed": false,
       "permissive": true,
       "access": "HF + llama.cpp / MLX / vLLM",
-      "notes": "MSL open agentic 30B dense \u2022 Apache 2.0 \u2022 local always-on agents \u2022 multimodal \u2022 distilled from Muse Spark \u2022 first Meta open weights since Llama 4"
+      "notes": "MSL open agentic 30B dense \u2022 Apache 2.0 \u2022 1M+ ctx \u2022 image/video in \u2022 local always-on agents \u2022 1.0 (Aug) \u2192 1.5 (HF 10 Dec) \u2022 AA Index v5.0.2 34 vs Inkling 2 Mini 20, Qwen4-35B-A3B 25 \u2022 DeepSWE 74.1 vs Qwen4 63.0 \u2022 FrontierCode-AA 2.0 26.2 \u2022 QAD NVFP4/MXFP8 + DFlash-2 drafters \u2022 first Meta open weights since Llama 4 (1.0) \u2022 score basis vs Beam (97) and Flint 1.1 (97): leads open sub-50B on AA and DeepSWE"
     },
     {
       "model": "MobileLLM-R2 2.5B",
@@ -1096,14 +1096,14 @@
       "notes": "SF coding lab \u2022 Laguna-M.1 ~226B + Laguna-S-2.1 118B + Laguna-XS-2.1 33B open weights \u2022 agentic software engineering focus"
     },
     {
-      "model": "Nemotron-Cascade-2 30B-A3B",
+      "model": "Nemotron-Labs Cascade-3 30B-A3B",
       "company": "NVIDIA",
-      "released": "2026-06-26",
-      "baseScore": 93,
+      "released": "2026-12-18",
+      "baseScore": 94,
       "openSource": true,
       "closed": false,
       "access": "HF + NGC",
-      "notes": "Nemotron Labs cascade/reasoning open weights \u2022 30B-A3B MoE"
+      "notes": "Nemotron Labs agentic-coding open weights \u2022 30B-A3B MoE post-trained from NVIDIA-Nemotron-3-Nano-30B-A3B-Base (US base) \u2022 Cascade RL + MOPD on ~1M SWE, terminal, front-end, cyber, 3D environments \u2022 OpenMDW 1.1 \u2022 HF 18 Dec \u2022 succeeds Cascade-2 (Jun) \u2022 score basis vs Inkling 2 Mini (84) and Nemotron 3.5 Bolt: best-in-class 3B-active agentic coding per card"
     },
     {
       "model": "Nemotron-Labs Audex / Puzzle",
@@ -2697,6 +2697,18 @@
       "foreignTeacherLabel": "zerank-2 (Qwen3-4B reranker) distillation scores",
       "access": "HF",
       "whyFlagged": "Ai2 scientific and patent embed \u2022 270M / 0.6B fine-tunes of Microsoft Harrier (US) \u2022 Apache 2.0 \u2022 32K \u2022 SPECTER-Bench nDCG@10 0.828 (base) vs SPECTER2 0.721 vs Harrier-0.6B 0.792 \u2022 Recall@100 82.4 vs 67.1 \u2022 weights, SPECTER-Bench, and eval code 8 Dec \u2022 distilled from zerank-2 (Qwen3-4B reranker), noted, soft \u221215 (not hard 0) \u2022 score basis vs Nomic Embed v2 (90) and EmbeddingGemma 2 (88): specialist search embed, Harrier US base"
+    },
+    {
+      "model": "GNM v4 / GMR v4",
+      "company": "Google",
+      "released": "2026-12-15",
+      "baseScore": 76,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": true,
+      "access": "HF + GitHub",
+      "notes": "Google generative anthropometric 3D head model (GNM v4.0) + ViT-L mesh regressor (GMR, TFLite) \u2022 identity/expression/pose/anatomy (eyes, teeth, tongue) \u2022 Apache 2.0 \u2022 arXiv 2607.23687 \u2022 HF 15\u201316 Dec \u2022 score basis vs DeFormer (78) and Primal VAE: specialist 3D asset, Apache license"
     }
   ],
   "flagged": [
@@ -3729,6 +3741,17 @@
       "chinaBaseLabel": "GLM-5.3-Flash (Z.ai)",
       "access": "HF",
       "whyFlagged": "Perplexity 321B/8-of-288 MoE research agent \u2022 MIT \u2022 RL post-train of GLM-5.3-Flash \u2022 HF 16 Dec \u2022 WANDR K=4 80.6 \u2022 Vals Legal Research Bench v2 #1 open \u2022 foreign GLM foundation, hard 0"
+    },
+    {
+      "model": "INTELLECT-4",
+      "company": "Prime Intellect",
+      "released": "2026-12-18",
+      "baseScore": 72,
+      "openSource": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "DeepSeek-V4-Flash-Base",
+      "access": "HF",
+      "whyFlagged": "NYC lab \u2022 MIT \u2022 HF 18 Dec \u2022 finetune of deepseek-ai/DeepSeek-V4-Flash-Base \u2022 foreign weight foundation, hard 0"
     }
   ],
   "hardwareWeights": {

@@ -4,6 +4,14 @@
 - Add ten US open-weight models (Nomic Embed v2, Evo 2, Essential Rnj-1, Foundation-Sec-8B, Orpheus TTS, Ultravox, YOLO11, DBRX, StripedHyena/RedPajama, Bark)
 - Link ten more companies to Hugging Face orgs
 
+0.103.0
+
+  Update Muse Glimmer
+  Update Cascade 3
+  Add GNM v4
+  Flag INTELLECT 4
+  Advance December pulse
+
 0.102.0
 
   Add EmbeddingGemma Biomed
