@@ -352,9 +352,11 @@
 | 338  | O11y-1 Flash | Grafana Labs | No | **0** ❌ | Released Dec 2026 • ❌ Foreign base: Qwen3.8-27B (Alibaba) • NYC observability VLM • LoRA on Qwen3.8-27B • Apache 2.0 • o11y-bench 1.1 Pass^3 81.3 vs base 64.1 • Grafana MCP • HF 9 Dec • foreign Qwen foundation, hard 0 | HF |
 | 339  | Hydra 1 Flash | Perplexity | No | **0** ❌ | Released Dec 2026 • ❌ Foreign base: GLM-5.3-Flash (Z.ai) • Perplexity 321B/8-of-288 MoE research agent • MIT • RL post-train of GLM-5.3-Flash • HF 16 Dec • WANDR K=4 80.6 • Vals Legal Research Bench v2 #1 open • foreign GLM foundation, hard 0 | HF |
 | 340  | INTELLECT-4 | Prime Intellect | No | **0** ❌ | Released Dec 2026 • ❌ Foreign base: DeepSeek-V4-Flash-Base • NYC lab • MIT • HF 18 Dec • finetune of deepseek-ai/DeepSeek-V4-Flash-Base • foreign weight foundation, hard 0 | HF |
+| 341  | Loyal 6GB | Loyal AI | No | **0** ❌ | Released Dec 2026 • ❌ Foreign base: Qwen3.8-27B (Alibaba) • SF lab (Loyal, formerly Underdog / Conway Research) • 27B ternary first checkpoint • Apache 2.0 • 6.16 GB GGUF • 262K • IFEval 91.8 vs Qwen 3.8 27B 91.3 vs Bonsai 2.5 90.8 • τ³-bench 84.2 • HF 16 Dec • architecture is Qwen3.8-27B, foreign Qwen foundation, hard 0 • Underdog Saluki stays the 2-bit GGUF row | HF |
+| 342  | SmolSwarm-9B | Hugging Face | No | **0** ❌ | Released Dec 2026 • ❌ Foreign base: Qwen3.5-9B (Alibaba) • HF NYC swarm research • Apache 2.0 • 9B SFT of Qwen3.5-9B on self-distilled 4-agent math transcripts • AoPS Team@4 76.0 vs base 67.7 • SmallMath 85.2 vs 80.5 • blog 17 Dec • foreign Qwen foundation, hard 0 • SmolLM3 stays on the frontier row | HF |
 
 > **US AI Pulse · December 2026**  
-> **1 day** since the last major US release — USAbench recency anchor
+> **2 days** since the last major US release — USAbench recency anchor
 
 ### Criteria
 - US HQ + US-built

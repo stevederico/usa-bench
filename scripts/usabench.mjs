@@ -151,6 +151,7 @@ const COMPANY_LINKS = {
   "Prama LLC": "PramaLLC",
   "Ideogram": "ideogram-ai",
   "Grafana Labs": "grafanalabs",
+  "Loyal AI": "LoyalAI",
 };
 
 function linkifyCompany(company) {

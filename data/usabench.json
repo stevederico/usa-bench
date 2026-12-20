@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-19",
+  "pulseDate": "2026-12-20",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 1,
+  "daysSinceMajorRelease": 2,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -3752,6 +3752,32 @@
       "chinaBaseLabel": "DeepSeek-V4-Flash-Base",
       "access": "HF",
       "whyFlagged": "NYC lab \u2022 MIT \u2022 HF 18 Dec \u2022 finetune of deepseek-ai/DeepSeek-V4-Flash-Base \u2022 foreign weight foundation, hard 0"
+    },
+    {
+      "model": "Loyal 6GB",
+      "company": "Loyal AI",
+      "released": "2026-12-16",
+      "baseScore": 72,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3.8-27B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "SF lab (Loyal, formerly Underdog / Conway Research) \u2022 27B ternary first checkpoint \u2022 Apache 2.0 \u2022 6.16 GB GGUF \u2022 262K \u2022 IFEval 91.8 vs Qwen 3.8 27B 91.3 vs Bonsai 2.5 90.8 \u2022 \u03c4\u00b3-bench 84.2 \u2022 HF 16 Dec \u2022 architecture is Qwen3.8-27B, foreign Qwen foundation, hard 0 \u2022 Underdog Saluki stays the 2-bit GGUF row"
+    },
+    {
+      "model": "SmolSwarm-9B",
+      "company": "Hugging Face",
+      "released": "2026-12-17",
+      "baseScore": 74,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3.5-9B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "HF NYC swarm research \u2022 Apache 2.0 \u2022 9B SFT of Qwen3.5-9B on self-distilled 4-agent math transcripts \u2022 AoPS Team@4 76.0 vs base 67.7 \u2022 SmallMath 85.2 vs 80.5 \u2022 blog 17 Dec \u2022 foreign Qwen foundation, hard 0 \u2022 SmolLM3 stays on the frontier row"
     }
   ],
   "hardwareWeights": {
