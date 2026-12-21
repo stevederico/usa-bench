@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-20",
+  "pulseDate": "2026-12-21",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 2,
+  "daysSinceMajorRelease": 3,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -306,6 +306,16 @@
       "closed": true,
       "access": "gemini.google.com / Gemini API / AI Studio / Antigravity",
       "notes": "Closed daily driver \u2022 12 Nov \u2022 agentic coding and Search default \u2022 1M in and out \u2022 $1.50/$7.50 per 1M \u2022 AA Index 51 at high, 54 at xhigh \u2022 beats Argon (50) and trails Carbon (59) \u2022 no weights \u2022 score basis vs Argon (86) and Carbon (91): one index point over Argon, still the fast tier"
+    },
+    {
+      "model": "Gemini Helium",
+      "company": "Google",
+      "released": "2026-12-18",
+      "baseScore": 89,
+      "openSource": false,
+      "closed": true,
+      "access": "gemini.google.com / Gemini API / AI Studio / Antigravity",
+      "notes": "Closed daily driver \u2022 18 Dec \u2022 gemini-helium \u2022 successor to Gemini 4 Hydrogen \u2022 1M ctx \u2022 $1.50/$7.50 same as Hydrogen \u2022 AA Index v5.1 55 at xhigh vs Hydrogen 50 \u2022 AutomationBench v1.5 52.0 vs Hydrogen 44 \u2022 default for Gemini agent \u2022 no weights \u2022 score basis vs Hydrogen (87) and Carbon (91): five AA points over Hydrogen on v5.1, four under Carbon"
     },
     {
       "model": "Gemini 4 Neon",
@@ -1232,14 +1242,14 @@
       "notes": "Closed small Claude \u2022 cheapest and fastest Haiku \u2022 about 75% less to run than Haiku 4.5"
     },
     {
-      "model": "GPT-Live 1.1 / Quip",
+      "model": "GPT-Live 1.2 / Quip",
       "company": "OpenAI",
-      "released": "2026-10-15",
-      "baseScore": 84,
+      "released": "2026-12-18",
+      "baseScore": 86,
       "openSource": false,
       "closed": true,
       "access": "ChatGPT / API",
-      "notes": "Closed full-duplex voice \u2022 1.1 successor to GPT-Live-1 (Plus default, 15 Oct) \u2022 Quip successor to mini \u2022 13 new voices \u2022 API still gpt-live-1"
+      "notes": "Closed full-duplex voice plus video \u2022 18 Dec \u2022 gpt-live-1.2 \u2022 listen/speak/see at once \u2022 Plus/Pro/Business/Enterprise default, Quip for Free/Go \u2022 41 voices 11 langs \u2022 $0.05/min audio, $0.07/min video \u2022 vendor 4 of 5 video and 4 of 5 voice tables vs Gemini Live Duplex 1 \u2022 no weights \u2022 score basis vs Gemini Live Duplex 1 (88) and Muse Realtime Voice (87): 1.2 successor, native video, still trails Duplex AA S2S #1"
     },
     {
       "model": "Mercury 3",
@@ -3778,6 +3788,30 @@
       "chinaBaseLabel": "Qwen3.5-9B (Alibaba)",
       "access": "HF",
       "whyFlagged": "HF NYC swarm research \u2022 Apache 2.0 \u2022 9B SFT of Qwen3.5-9B on self-distilled 4-agent math transcripts \u2022 AoPS Team@4 76.0 vs base 67.7 \u2022 SmallMath 85.2 vs 80.5 \u2022 blog 17 Dec \u2022 foreign Qwen foundation, hard 0 \u2022 SmolLM3 stays on the frontier row"
+    },
+    {
+      "model": "π1",
+      "company": "Physical Intelligence",
+      "released": "2026-12-16",
+      "baseScore": 86,
+      "openSource": false,
+      "closed": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen3-8B (Alibaba)",
+      "access": "Pi API beta",
+      "whyFlagged": "SF lab \u2022 closed robot FM 16 Dec \u2022 action-native Mixture of Transformers \u2022 language backbone initialized from Qwen3-8B, own RoboViT vision encoder \u2022 physical task horizon ~6m 53s vs \u03c00.7 39s vs GPT-6.2 Astra 32s \u2022 8B understanding backbone \u2022 no public weights \u2022 foreign Qwen foundation, hard 0"
+    },
+    {
+      "model": "Guardian 1 Decider",
+      "company": "Perplexity",
+      "released": "2026-12-16",
+      "baseScore": 80,
+      "openSource": false,
+      "closed": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen4-35B-A3B (Alibaba)",
+      "access": "Perplexity Decisions API / OpenRouter",
+      "whyFlagged": "Closed security decider \u2022 16 Dec \u2022 Qwen4-35B-A3B backbone \u2022 262K \u2022 $0.02 per 1M input \u2022 SecDetect AUPRC 0.9229 vs Decider v1.3 0.8736 \u2022 no weights \u2022 pplx-decider-v1.3 stays the open Qwen3.8 row \u2022 foreign Qwen foundation, hard 0"
     }
   ],
   "hardwareWeights": {

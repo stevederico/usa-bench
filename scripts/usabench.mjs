@@ -152,6 +152,7 @@ const COMPANY_LINKS = {
   "Ideogram": "ideogram-ai",
   "Grafana Labs": "grafanalabs",
   "Loyal AI": "LoyalAI",
+  "Physical Intelligence": "physical-intelligence",
 };
 
 function linkifyCompany(company) {
