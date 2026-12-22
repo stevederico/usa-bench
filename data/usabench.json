@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-21",
+  "pulseDate": "2026-12-22",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 3,
+  "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -198,6 +198,16 @@
       "notes": "Closed flagship \u2022 9 Nov \u2022 same weights, Fable for everyone and Mythos for verified cyber and life sciences \u2022 $8/$40 \u2022 fast mode $16/$80 \u2022 up to 30% faster than Fable 5.1 \u2022 FrontierCode 2.0 49.1 \u2022 FrontierSWE v2 69.9 \u2022 1M ctx \u2022 no weights \u2022 score basis vs Gemini 4 Carbon (91) and Opus 5.5 (90): leads both on Anthropic coding tables"
     },
     {
+      "model": "Claude Opus 5.6",
+      "company": "Anthropic",
+      "released": "2026-12-21",
+      "baseScore": 94,
+      "openSource": false,
+      "closed": true,
+      "access": "claude.ai / API / AWS / Google Cloud / Microsoft Foundry",
+      "notes": "Closed coding driver \u2022 21 Dec \u2022 claude-opus-5-6 \u2022 $4/$20 same as Opus 5.5, fast mode $8/$40 up to 2.5x \u2022 1M ctx \u2022 AA Index v5.1 65 vs GPT-6.3 Astra 61 vs Gemini 4 Neon 59 \u2022 FrontierCode 2.0 57.6 vs Astra 44.1 vs Neon 46.2 \u2022 Terminal-Bench 4.1 73.0 vs Astra 67.3 vs Fable 5.2 65.8 \u2022 vision and spatial jump vs Opus 5.5 \u2022 no weights \u2022 score basis vs Fable 5.2 (93) and GPT-6.3 Astra (93): ties Fable on AA, leads those coding tables"
+    },
+    {
       "model": "GPT-6.1 Sol / GPT-6 (Astra/Sol/Luna)",
       "company": "OpenAI",
       "released": "2026-09-29",
@@ -246,6 +256,16 @@
       "closed": true,
       "access": "ChatGPT Work / Codex / API",
       "notes": "Closed flagship \u2022 11 Dec \u2022 gpt-6.3-astra \u2022 1.05M ctx \u2022 $8/$40 same as 6.2 Astra \u2022 native audio and video \u2022 persistent mode up to 24h \u2022 3\u00d7 Plus/Pro/Business usage vs 6.2 \u2022 25% faster API \u2022 Terminal-Bench 4.1 67.3 vs Fable 5.2 65.8 vs Neon 61.2 \u2022 Vals Index v2.3 71.7 vs Fable 70.4 vs Neon 69.8 \u2022 Vals Code Migration 89.6 vs Fable 85.8 \u2022 Critical cyber, High self-improvement \u2022 no weights \u2022 score basis vs Fable 5.2 (93) and GPT-6.2 Astra (92): leads OpenAI coding tables, Silicon Report 0.8 AA under Fable"
+    },
+    {
+      "model": "GPT-Ada",
+      "company": "OpenAI",
+      "released": "2026-12-21",
+      "baseScore": 94,
+      "openSource": false,
+      "closed": true,
+      "access": "Voyager (invite-only) / Codex / API (partners)",
+      "notes": "Closed Voyager flagship \u2022 21 Dec \u2022 gpt-ada \u2022 invite-only partners, not ChatGPT \u2022 text, image, and audio in, text out \u2022 OpenAI says generally above GPT-6.3 Astra by small margins \u2022 GDPx chip 37.1 vs Fable 5.2 15.6 \u2022 64-bit RISC-V from-scratch 5.0x reference throughput vs Astra 2.1x \u2022 Critical cyber, High bio/chem and self-improvement \u2022 no public price \u2022 no weights \u2022 score basis vs GPT-6.3 Astra (93) and Fable 5.2 (93): next-gen restricted SKU, small margins over Astra"
     },
     {
       "model": "GPT-6.2 Sol",
@@ -1232,6 +1252,16 @@
       "notes": "Closed fast Claude 5.5 \u2022 $2/$10 \u2022 near Opus on most work \u2022 use open US weights for sovereignty"
     },
     {
+      "model": "Claude Sonnet 5.6",
+      "company": "Anthropic",
+      "released": "2026-12-21",
+      "baseScore": 91,
+      "openSource": false,
+      "closed": true,
+      "access": "claude.ai / API / AWS / Google Cloud / Microsoft Foundry",
+      "notes": "Closed everyday \u2022 21 Dec \u2022 claude-sonnet-5-6 \u2022 $2/$10 same as Sonnet 5.5 \u2022 Free plan default \u2022 1M ctx \u2022 AA Index v5.1 59 tying Gemini 4 Neon, two under GPT-6.3 Astra 61 \u2022 FrontierCode 2.0 52.1 vs Astra 44.1 vs Neon 46.2 \u2022 Terminal-Bench 4.1 67.9 vs Astra 67.3 \u2022 no weights \u2022 score basis vs Gemini 4 Neon (92) and GPT-6.2 Sol (90): ties Neon on Anthropic AA v5.1, Sol price"
+    },
+    {
       "model": "Claude Haiku 5.5",
       "company": "Anthropic",
       "released": "2026-10-07",
@@ -2100,6 +2130,18 @@
       "permissive": false,
       "access": "HF + GitHub",
       "notes": "Apple AIML one-step image-to-3D \u2022 1-step plus 4-step and LiTo teacher \u2022 3D Gaussians and meshes \u2022 0.2s B200 / 3.2s M5 Max \u2022 Apple Machine Learning Research Model license \u2022 code MIT-style recipes on GitHub \u2022 HF 14 Dec \u2022 score basis vs TRELLIS.2-4B (86) and Grog3D (84): one-step specialist, research license sits with that 3D band"
+    },
+    {
+      "model": "ActionMeshV2",
+      "company": "Meta",
+      "released": "2026-12-21",
+      "baseScore": 84,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + GitHub",
+      "notes": "Meta Reality Labs video-to-4D \u2022 21 Dec \u2022 animates mesh or 3D Gaussians from video \u2022 128 deformation nodes, identity stays fixed \u2022 FAIR Noncommercial Research License \u2022 ActionBench 11x faster than ActionMesh, up to 23% better on long clips \u2022 HF facebook/ActionMeshV2 \u2022 first-frame assets use TripoSG/TripoSplat at inference, motion weights are Meta \u2022 score basis vs Grog3D (84) and FLiTo (85): 4D animation specialist, research license sits with that 3D band"
     },
     {
       "model": "NLLB-200 distilled 600M",
