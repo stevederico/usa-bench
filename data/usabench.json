@@ -1,5 +1,5 @@
 {
-  "pulseDate": "2026-12-22",
+  "pulseDate": "2026-12-23",
   "pulseLabel": "December 2026",
   "daysSinceMajorRelease": 1,
   "chinaBasePenalty": 25,
@@ -80,15 +80,15 @@
       "notes": "E4B 8B/4B post-train of Gemma 4 E4B (US) 23 Oct \u2022 E2B 5B/2B distilled from E4B onto Gemma 4 E2B (US) 4 Dec \u2022 64K \u2022 OpenMDW-1.1 \u2022 RL with NeMo Gym \u2022 E4B teacher GPT-OSS-120B (US) \u2022 E2B Q4_K_M ~2GB \u2022 conversational agents on RTX and Jetson \u2022 score basis vs Dory 4B (86) and Granite Speech 5.0 (88): E4B leads Gemma 4 E4B on NVIDIA agent benches, E2B is the 2GB sibling"
     },
     {
-      "model": "Nemotron Labs Dory 1.0",
+      "model": "Nemotron Labs Dory 2.0",
       "company": "NVIDIA",
-      "released": "2026-10-16",
-      "baseScore": 86,
+      "released": "2026-12-22",
+      "baseScore": 90,
       "openSource": true,
       "closed": false,
       "permissive": true,
-      "access": "HF",
-      "notes": "Looped 4B nGPT \u2022 own pretrain 6T \u2022 256K \u2022 elastic 1/2/4 loops \u2022 OpenMDW-1.1 \u2022 BF16/MXFP8/NVFP4/GGUF \u2022 GPQA-D 69.2 \u2022 SWE-V 50.3 \u2022 SFT teacher GPT-OSS-120B (US)"
+      "access": "HF + NGC",
+      "notes": "Looped 4B GDP plus attention \u2022 own pretrain 7T \u2022 256K \u2022 elastic 1\u20134 loops \u2022 OpenMDW-1.1 \u2022 BF16/NVFP4/GGUF \u2022 AIME25 94.6 and SWE-V 65.5 at K=4 vs Dory 1.0 GPQA-D 69.2 and SWE-V 50.3 \u2022 depth distillation from own higher loops \u2022 HF 22 Dec \u2022 score basis vs Bolt E4B (88) and Cascade-3 (94): 4B looped reasoner, leads those NVIDIA 4B tables, under the 30B-A3B coding row"
     },
     {
       "model": "Gemma 4",
@@ -2359,6 +2359,17 @@
       "permissive": true,
       "access": "HF",
       "notes": "San Francisco lab \u2022 800M/100M MoE TTS \u2022 Apache 2.0 \u2022 own GDN plus attention backbone \u2022 zero-shot clone \u2022 word-level delivery \u2022 browser and on-device \u2022 up to 10 min audio \u2022 blog 9 Nov \u2022 semantic codec distilled from Wav2Vec2-BERT (US) \u2022 score basis vs Audio8 (81), Kokoro (82), and Higgs TTS 3 (88): leads the tiny Apache speech band, trails the 4B Higgs line"
+    },
+    {
+      "model": "ZONOS3-Small",
+      "company": "Zyphra",
+      "released": "2026-12-22",
+      "baseScore": 91,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "access": "HF + Zyphra Cloud",
+      "notes": "SF lab \u2022 22 Dec \u2022 61B/3.9B MoE audio-language \u2022 own GDN plus global attention plus ZAC 1 codec \u2022 Apache 2.0 \u2022 TTS, ASR, and omni in one checkpoint \u2022 100+ speech langs \u2022 HF Open ASR multilingual #1 open \u2022 ZTTS2-Eval 35-lang WER 4.84% #1 of 23 \u2022 MMAU 74.9 \u2022 weights plus ZONOS3-dataset \u2022 score basis vs SOV-Transcribe-1 (91) and Higgs TTS 3 (88): open omni audio sibling of Mini, ASR lead among open weights on that board"
     },
     {
       "model": "ZAYA1.5-8B-Diffusion",
