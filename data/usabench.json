@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-23",
+  "pulseDate": "2026-12-24",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 1,
+  "daysSinceMajorRelease": 2,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -1938,6 +1938,18 @@
       "notes": "12M shared stereo perception \u2022 own CNN-Transformer \u2022 disparity, object/instance seg, robot ROI \u2022 NVIDIA Open Model License \u2022 TensorRT \u2022 1280x720 \u2022 nine robot heads \u2022 HF 12 Dec \u2022 no public bench scores \u2022 score basis vs GEM-X (78) and MotionBricks (83): smaller robot-perception specialist, under those motion rows"
     },
     {
+      "model": "FoundationFlow",
+      "company": "NVIDIA",
+      "released": "2026-12-21",
+      "baseScore": 76,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + GitHub",
+      "notes": "NVIDIA Isaac 14M scene-flow decoder on frozen DINOv3 ViT-L/16 (US) \u2022 RGB-D to dense 3D flow \u2022 NVIDIA research license \u2022 KITTI SF outliers 5.51 \u2022 ADT-Flow EPE3D 5.77 mm \u2022 trained on 2.2M synthetic pairs, zero-shot on real \u2022 GitHub and HF 21 Dec \u2022 score basis vs SceneFields (76) and GEM-X (78): RGB-D flow sibling, research license sits with that perception band"
+    },
+    {
       "model": "STRATA",
       "company": "NVIDIA",
       "released": "2026-11-02",
@@ -2762,7 +2774,7 @@
       "whyFlagged": "Ai2 scientific and patent embed \u2022 270M / 0.6B fine-tunes of Microsoft Harrier (US) \u2022 Apache 2.0 \u2022 32K \u2022 SPECTER-Bench nDCG@10 0.828 (base) vs SPECTER2 0.721 vs Harrier-0.6B 0.792 \u2022 Recall@100 82.4 vs 67.1 \u2022 weights, SPECTER-Bench, and eval code 8 Dec \u2022 distilled from zerank-2 (Qwen3-4B reranker), noted, soft \u221215 (not hard 0) \u2022 score basis vs Nomic Embed v2 (90) and EmbeddingGemma 2 (88): specialist search embed, Harrier US base"
     },
     {
-      "model": "GNM v4 / GMR v4",
+      "model": "GNM v4 / GMR v4 / GLR v4",
       "company": "Google",
       "released": "2026-12-15",
       "baseScore": 76,
@@ -2771,7 +2783,7 @@
       "fullOpen": false,
       "permissive": true,
       "access": "HF + GitHub",
-      "notes": "Google generative anthropometric 3D head model (GNM v4.0) + ViT-L mesh regressor (GMR, TFLite) \u2022 identity/expression/pose/anatomy (eyes, teeth, tongue) \u2022 Apache 2.0 \u2022 arXiv 2607.23687 \u2022 HF 15\u201316 Dec \u2022 score basis vs DeFormer (78) and Primal VAE: specialist 3D asset, Apache license"
+      "notes": "Google generative anthropometric 3D head model (GNM v4.0) + ViT-L mesh regressor (GMR) + 729-point 2D landmark regressor (GLR, TFLite) \u2022 identity/expression/pose/anatomy (eyes, teeth, tongue) \u2022 Apache 2.0 \u2022 arXiv 2607.23687 \u2022 HF 15\u201316 Dec \u2022 score basis vs DeFormer (78) and Primal VAE: specialist 3D asset, Apache license"
     }
   ],
   "flagged": [
@@ -3543,7 +3555,7 @@
       "whyFlagged": "NVIDIA NVFP4 quantization-aware distill of Qwen3.8-27B \u2022 NVIDIA Open Model Agreement plus Qwen Apache \u2022 HF 4 Nov \u2022 GPQA-D 87.94 vs BF16 88.19 \u2022 foreign Qwen foundation, hard 0 \u2022 Qwen3.8-27B Draft stays a separate flagged row"
     },
     {
-      "model": "Qwen4-35B-A3B-NVFP4",
+      "model": "Qwen4-35B-A3B-NVFP4 / FP4-Local",
       "company": "NVIDIA",
       "released": "2026-12-14",
       "baseScore": 74,
@@ -3552,7 +3564,7 @@
       "chinaBase": true,
       "chinaBaseLabel": "Qwen4-35B-A3B (Alibaba)",
       "access": "HF",
-      "whyFlagged": "NVIDIA NVFP4 quant of Qwen4-35B-A3B \u2022 Apache 2.0 \u2022 HF 14 Dec \u2022 GPQA-D 86.70 vs BF16 86.53 \u2022 Terminal-Bench 2.1 85.67 vs 83.71 \u2022 foreign Qwen foundation, hard 0 \u2022 Qwen3.8-27B-NVFP4-QAD stays a separate flagged row"
+      "whyFlagged": "NVIDIA NVFP4 (14 Dec) plus FP4-Local QAD (21 Dec) of Qwen4-35B-A3B \u2022 Apache 2.0 \u2022 FP4-Local 34.3 GB for DGX Spark / RTX PRO 6000 \u2022 GPQA-D 85.77 vs BF16 86.53 \u2022 Terminal-Bench 2.1 84.27 vs 83.71 \u2022 foreign Qwen foundation, hard 0 \u2022 Qwen3.8-27B-NVFP4-QAD stays a separate flagged row"
     },
     {
       "model": "Lyra 2.0",
@@ -3828,6 +3840,19 @@
       "chinaBaseLabel": "Qwen3.8-27B (Alibaba)",
       "access": "HF",
       "whyFlagged": "SF lab (Loyal, formerly Underdog / Conway Research) \u2022 27B ternary first checkpoint \u2022 Apache 2.0 \u2022 6.16 GB GGUF \u2022 262K \u2022 IFEval 91.8 vs Qwen 3.8 27B 91.3 vs Bonsai 2.5 90.8 \u2022 \u03c4\u00b3-bench 84.2 \u2022 HF 16 Dec \u2022 architecture is Qwen3.8-27B, foreign Qwen foundation, hard 0 \u2022 Underdog Saluki stays the 2-bit GGUF row"
+    },
+    {
+      "model": "Pack of Pups",
+      "company": "Loyal AI",
+      "released": "2026-12-17",
+      "baseScore": 74,
+      "openSource": true,
+      "closed": false,
+      "permissive": true,
+      "chinaBase": true,
+      "chinaBaseLabel": "Qwen4-35B-A3B (Alibaba)",
+      "access": "HF",
+      "whyFlagged": "SF lab (Loyal) \u2022 35B/3B ternary MoE \u2022 Apache 2.0 \u2022 11.6 GB weights, 16.05 GB with Engram \u2022 256 experts, 8 active \u2022 HF 17 Dec, factuality update 19 Dec \u2022 built on Qwen4-35B-A3B, vision dropped \u2022 \u03c4\u00b2 78.8 vs Qwen4 79.9 \u2022 BFCL v4 67.2 vs 70.4 \u2022 foreign Qwen foundation, hard 0 \u2022 Loyal 6GB stays the Qwen3.8 ternary row"
     },
     {
       "model": "SmolSwarm-9B",
