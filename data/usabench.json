@@ -1,7 +1,7 @@
 {
-  "pulseDate": "2026-12-24",
+  "pulseDate": "2026-12-25",
   "pulseLabel": "December 2026",
-  "daysSinceMajorRelease": 2,
+  "daysSinceMajorRelease": 3,
   "chinaBasePenalty": 25,
   "foreignTeacherPenalty": 15,
   "fullOpenBonus": 5,
@@ -2047,6 +2047,18 @@
       "notes": "Meta FAIR 1B looping SfM transformer \u2022 camera poses, depth, and point clouds from overlapping images or video \u2022 FAIR Noncommercial Research License \u2022 HF created 2 Dec, card 7 Dec \u2022 score basis vs Depth Pro 2 (84) and GEM-X (78): larger 3D reconstruction specialist, research license sits under Depth Pro"
     },
     {
+      "model": "CoWTracker2",
+      "company": "Meta",
+      "released": "2026-12-23",
+      "baseScore": 82,
+      "openSource": true,
+      "closed": false,
+      "fullOpen": false,
+      "permissive": false,
+      "access": "HF + GitHub",
+      "notes": "Meta FAIR sparse point tracker \u2022 3.9 GB float32 \u2022 query points through video, visibility, confidence, and 3D motion state \u2022 FAIR Noncommercial Research License \u2022 TAP-Vid mean AJ 73.3 vs CoTracker3 64.5 vs CoWTracker 71.3 \u2022 arXiv 2612.37752 \u2022 HF 23 Dec \u2022 score basis vs LoopMap (82) and GEM-X (78): video point-track sibling, research license sits with that vision band"
+    },
+    {
       "model": "Universal Brain (xtiny\u2013base)",
       "company": "Meta",
       "released": "2026-12-09",
@@ -2737,15 +2749,15 @@
       "notes": "SF lab (Underdog) \u2022 English TTS \u2022 38.2M \u2022 31.7 MB one voice, 40.6 MB two voices \u2022 numpy runtime \u2022 non-commercial license \u2022 vendor Gradium hard-case WER 1.42% (Mira) \u2022 speech model is theirs \u2022 audio decoder adapted from Kyutai Mimi \u2022 HF 5 Nov \u2022 score basis vs Whistle (75) and Kokoro-82M (82): tiny TTS, under the Apache Kokoro base"
     },
     {
-      "model": "Voice Isolator / SAVA",
+      "model": "Voice Isolator 1.5 / SAVA",
       "company": "Inworld AI",
-      "released": "2026-11-18",
+      "released": "2026-12-22",
       "baseScore": 82,
       "openSource": true,
       "closed": false,
       "permissive": true,
-      "access": "HF",
-      "notes": "Mountain View lab \u2022 Apache 2.0 \u2022 48 kHz voice denoise (offline 64M + 20 ms realtime 58M) plus SAVA semantic VAD and end-of-turn \u2022 VIBE 0.768 vs MossFormer2 0.695 \u2022 SAVA median 71 ms turn detect \u2022 HF 18 Nov \u2022 score basis vs NemotronLabs RE-USE (80) and Nemotron-3-Diarization (84): newer open speech utilities, sit with that specialist band"
+      "access": "HF + GitHub",
+      "notes": "Mountain View lab \u2022 Apache 2.0 \u2022 v1.5 offline 131M (22 Dec) plus 20 ms realtime 58M and SAVA semantic VAD \u2022 48 kHz \u2022 foreground / both / stereo vocals policies, keeps room reverb \u2022 v1 VIBE 0.768 vs MossFormer2 0.695 \u2022 SAVA median 71 ms turn detect \u2022 score basis vs NemotronLabs RE-USE (80) and Nemotron-3-Diarization (84): current isolator family, sits with that specialist band"
     },
     {
       "model": "OCRia-nano-1",
